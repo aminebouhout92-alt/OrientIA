@@ -7,12 +7,12 @@ import streamlit as st
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 FICHIERS_CSS = ("style.css", "animation.css")
 
-ORANGE = "#F2803A"
-GREEN = "#5EF0A8"
+ORANGE = "#F28A43"
+GREEN = "#69D6A2"
 BROWN = "#4A3426"
-TEXT = "#F5EDE6"
-MUTED = "#9A8B80"
-PALETTE = [ORANGE, GREEN, "#F5C16C", "#C0562A", "#8C6A52", "#E8A87C"]
+TEXT = "#F7F1EB"
+MUTED = "#AD9E92"
+PALETTE = [ORANGE, GREEN, "#F5C16C", "#D96C2E", "#8C6A52", "#E8A87C"]
 
 
 def charger_css():
@@ -78,12 +78,15 @@ def style_fig(fig, hauteur: int = 360):
     fig.update_layout(
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        font=dict(color=TEXT, family="Poppins, sans-serif"),
+        font=dict(color=TEXT, family="DM Sans, sans-serif", size=12),
         height=hauteur,
-        margin=dict(l=10, r=10, t=55, b=10),
-        title=dict(font=dict(size=17)),
-        legend=dict(orientation="h", y=-0.2, bgcolor="rgba(0,0,0,0)"),
+        margin=dict(l=18, r=48, t=62, b=42),
+        title=dict(font=dict(size=16, color=TEXT, family="Manrope, sans-serif"), x=0.02, xanchor="left"),
+        legend=dict(orientation="h", y=-0.22, bgcolor="rgba(0,0,0,0)", font=dict(color=MUTED)),
         colorway=PALETTE,
+        hoverlabel=dict(bgcolor="#211914", bordercolor="#5A4030", font=dict(color=TEXT, family="DM Sans, sans-serif")),
+        hovermode="closest",
+        autosize=True,
     )
     fig.update_xaxes(showgrid=False, zeroline=False, color=MUTED)
     fig.update_yaxes(gridcolor="rgba(255,255,255,0.06)", zeroline=False, color=MUTED)
