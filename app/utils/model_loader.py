@@ -81,7 +81,12 @@ def recommander(profils: pd.DataFrame, notes: dict, interets=None) -> pd.DataFra
     mats = [m for m in notes if m in profils.columns]
     if not mats:
         raise ValueError("Aucune matière commune entre les notes et les profils des filières.")
-    ecart = (profils[mats] - pd.Series(notes)[mats]).abs().mean(axis=1)
-    score = 100 * np.exp(-ecart / 6) + profils["filiere"].isin(interets) * 5
+    valeurs = pd.Series(notes, dtype="float64")[mats]
+    if not np.isfinite(valeurs.to_numpy()).all() or ((valeurs < 0) | (valeurs > 20)).any():
+        raise ValueError("Les notes doivent être comprises entre 0 et 20.")
+    ecart = (profils[mats] - valeurs).abs().mean(axis=1)
+    # 95 % proximité académique + 5 points maximum pour un intérêt déclaré.
+    proximite = 100 * np.exp(-ecart / 6)
+    score = proximite * 0.95 + profils["filiere"].isin(interets) * 5
     res = pd.DataFrame({"filiere": profils["filiere"], "score": score.clip(upper=100).round(1)})
     return res.sort_values("score", ascending=False).reset_index(drop=True)
