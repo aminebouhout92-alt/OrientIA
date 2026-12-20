@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Spark generated data
+02_SPARK_PIPELINE/OrientIA/data/
+02_SPARK_PIPELINE/OrientIA/spark-warehouse/
+02_SPARK_PIPELINE/OrientIA/metastore_db/
+
+# Large datasets and generated models
+03_ML_DATASET_SOURCE/models/
+
+# Local integration outputs
+data/integration_staging/rapport_qualite.json
+
+# Logs
+*.log
+
+**/__pycache__/
