@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -12,7 +12,6 @@ venv/
 02_SPARK_PIPELINE/OrientIA/metastore_db/
 
 # Large datasets and generated models
-03_ML_DATASET_SOURCE/data/
 03_ML_DATASET_SOURCE/models/
 
 # Local integration outputs
