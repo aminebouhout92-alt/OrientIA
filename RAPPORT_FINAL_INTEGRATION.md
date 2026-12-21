@@ -138,6 +138,38 @@ Interfaces :
 - Streamlit lancé sur `http://localhost:8501`.
 - Réponse HTTP `200 OK` vérifiée.
 
+### Résultats pytest enregistrés
+
+```text
+tests/test_app.py::test_recommandation_trie_et_bornee PASSED
+tests/test_app.py::test_interets_ameliorent_le_classement PASSED
+tests/test_app.py::test_notes_nulles PASSED
+3 passed in 0.52s
+
+test_pipeline.py::test_notes_absentes_conservees_et_hors_bornes_rejetees PASSED
+1 passed in 27.93s
+```
+
+## 7.1. Figures de preuve
+
+### Interface Spark
+
+![Interface Spark Master](./figures/spark_interface.png)
+
+L'interface affiche Spark 3.5.3, un worker actif, 8 cœurs disponibles et 14.3 GiB de mémoire totale.
+
+### Interface HDFS
+
+![Interface HDFS NameNode](./figures/hdfs_interface.png)
+
+L'interface confirme le NameNode actif, le DataNode vivant, le mode hors safemode et l'état du stockage HDFS.
+
+### Dépôt GitHub
+
+![Dépôt GitHub OrientIA](./figures/github_repository.png)
+
+Le dépôt public contient les dossiers application, Spark et données ML ainsi que le rapport final d'intégration.
+
 ## 8. Intégration Streamlit
 
 La page Décideur lit désormais les agrégats Spark réels de `data/processed`.
