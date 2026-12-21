@@ -1,0 +1,49 @@
+name: eduorient
+services:
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: namenode
+    environment:
+      - CLUSTER_NAME=eduorient
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+      - HDFS_CONF_dfs_replication=1
+      - HDFS_CONF_dfs_permissions_enabled=false
+    ports: ["9870:9870", "9000:9000"]
+    volumes:
+      - hdfs_name:/hadoop/dfs/name
+      - ../03_ML_DATASET_SOURCE/data/raw:/dataset:ro
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: datanode
+    environment:
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+    depends_on: [namenode]
+    volumes: ["hdfs_data:/hadoop/dfs/data"]
+  spark-master:
+    image: eduorient-spark:3.5.3
+    build: .
+    user: root
+    container_name: spark-master
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master"]
+    ports: ["8080:8080", "7077:7077"]
+  spark-worker:
+    image: eduorient-spark:3.5.3
+    build: .
+    user: root
+    container_name: spark-worker
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "--memory", "3g", "spark://spark-master:7077"]
+    depends_on: [spark-master]
+  pipeline:
+    image: eduorient-spark:3.5.3
+    build: .
+    user: root
+    profiles: ["pipeline"]
+    depends_on: [namenode, datanode, spark-master, spark-worker]
+    environment:
+      - ORIENTIA_MODE=hdfs
+      - ORIENTIA_SPARK_MASTER=spark://spark-master:7077
+    volumes: ["..:/project"]
+    command: ["/opt/spark/bin/spark-submit", "--driver-memory", "2g", "--conf", "spark.executor.memory=2g", "/project/02_SPARK_PIPELINE/src/run_pipeline.py"]
+volumes:
+  hdfs_name:
+  hdfs_data:

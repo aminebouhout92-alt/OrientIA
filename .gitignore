@@ -1,0 +1,12 @@
+.venv*/
+__pycache__/
+*.parquet
+*.pkl
+students.csv
+spark_clean/
+spark_out/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
