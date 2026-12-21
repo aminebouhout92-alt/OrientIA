@@ -1,0 +1,97 @@
+/* =====================================================================
+   ANIMATIONS & FINITIONS  (chargé après style.css)
+   ===================================================================== */
+
+/* Compteurs animés : nombres entiers animables en CSS pur */
+@property --i { syntax: '<integer>'; initial-value: 0; inherits: false; }
+@property --d { syntax: '<integer>'; initial-value: 0; inherits: false; }
+
+/* ---------- Définition des animations ---------- */
+@keyframes apparait { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+@keyframes glisse   { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+@keyframes surgit   { from { opacity: 0; } to { opacity: 1; } }
+@keyframes remplir  { from { width: 0; } }
+@keyframes monte    { from { --i: 0; --d: 0; } }
+@keyframes pousse   { from { opacity: 0; transform: scale(.35); } to { opacity: 1; transform: scale(1); } }
+@keyframes trace    { to { stroke-dashoffset: 0; } }
+@keyframes flux     { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+@keyframes flotte   { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes pulse    { 0% { box-shadow: 0 0 0 0 rgba(94,240,168,.6); } 70% { box-shadow: 0 0 0 10px rgba(94,240,168,0); } 100% { box-shadow: 0 0 0 0 rgba(94,240,168,0); } }
+@keyframes lueur    { 0%, 100% { box-shadow: 0 8px 20px rgba(242,128,58,.30); } 50% { box-shadow: 0 8px 36px rgba(242,128,58,.70); } }
+@keyframes brille   { 0% { left: -60%; } 35% { left: 160%; } 100% { left: 160%; } }
+
+/* ---------- Entrées en scène (fill-mode "backwards" : le survol reste possible) ---------- */
+.entete, .carte, .top-carte { animation: apparait .7s cubic-bezier(.2,.7,.2,1) backwards; }
+.hero  { animation: apparait .7s cubic-bezier(.2,.7,.2,1) backwards, flux 12s ease infinite; background-size: 220% 220%; }
+.kpi   { animation: apparait .7s cubic-bezier(.2,.7,.2,1) backwards; }
+.item  { animation: glisse .6s cubic-bezier(.2,.7,.2,1) backwards; }
+.barre div { animation: remplir 1.1s cubic-bezier(.2,.7,.2,1) backwards; }
+div[data-testid="stPlotlyChart"] { animation: surgit .9s ease .15s backwards; }
+
+/* ---------- Compteurs animés (KPI) ---------- */
+.compte { animation: monte 1.5s cubic-bezier(.2,.7,.2,1) backwards; counter-reset: ci var(--i) cd var(--d); }
+.compte::after        { content: counter(ci) "." counter(cd); }
+.compte.pct::after    { content: counter(ci) "." counter(cd) " %"; }
+.compte.entier::after { content: counter(ci); }
+
+/* ---------- Survols ---------- */
+.kpi, .item, .carte, .top-carte, div[data-testid="stPlotlyChart"] {
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.kpi:hover { transform: translateY(-5px); border-color: rgba(242,128,58,.55); box-shadow: 0 14px 34px rgba(242,128,58,.18); }
+.item:hover { transform: translateX(6px); border-color: rgba(242,128,58,.5); }
+.top-carte:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(242,128,58,.22); }
+div[data-testid="stPlotlyChart"]:hover { border-color: rgba(242,128,58,.35); }
+
+/* ---------- Reflet qui passe sur la carte principale ---------- */
+.top-carte { position: relative; overflow: hidden; }
+.top-carte::after {
+  content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.13), transparent);
+  transform: skewX(-20deg); animation: brille 6s ease-in-out 1.2s infinite; pointer-events: none;
+}
+
+/* ---------- Graphiques Plotly : barres qui poussent, courbe qui se dessine ---------- */
+.js-plotly-plot .barlayer .point path {
+  transform-box: fill-box; transform-origin: 50% 100%;
+  animation: pousse .9s cubic-bezier(.2,.8,.2,1) backwards;
+}
+.js-plotly-plot .barlayer .point:nth-child(2) path { animation-delay: .08s; }
+.js-plotly-plot .barlayer .point:nth-child(3) path { animation-delay: .16s; }
+.js-plotly-plot .barlayer .point:nth-child(4) path { animation-delay: .24s; }
+.js-plotly-plot .barlayer .point:nth-child(5) path { animation-delay: .32s; }
+.js-plotly-plot .barlayer .point:nth-child(6) path { animation-delay: .40s; }
+.js-plotly-plot .barlayer .point:nth-child(7) path { animation-delay: .48s; }
+.js-plotly-plot .barlayer .point:nth-child(n+8) path { animation-delay: .56s; }
+
+.js-plotly-plot .scatterlayer .trace .lines path {
+  stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: trace 1.8s ease-out .2s forwards;
+}
+.js-plotly-plot .scatterlayer .trace .js-fill { animation: surgit 1.6s ease-out .7s backwards; }
+.js-plotly-plot .scatterlayer .trace .points path { animation: surgit .6s ease-out 1.5s backwards; }
+
+/* ---------- Logo, bouton, badge ---------- */
+.logo { animation: flotte 4s ease-in-out infinite; }
+div[data-testid="stFormSubmitButton"] > button { animation: lueur 2.8s ease-in-out infinite; }
+.stButton > button:active, div[data-testid="stFormSubmitButton"] > button:active { transform: scale(.96); }
+
+.entete { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; }
+.badge-live {
+  display: inline-flex; align-items: center; gap: .55rem; padding: .35rem .9rem; border-radius: 999px;
+  background: rgba(94,240,168,.10); border: 1px solid rgba(94,240,168,.25);
+  color: #5ef0a8; font-size: .8rem; font-weight: 500;
+}
+.badge-live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #5ef0a8; animation: pulse 1.8s infinite; }
+
+/* ---------- Finitions ---------- */
+html { scroll-behavior: smooth; }
+::selection { background: #f2803a; color: #fff; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #3a2a20; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #f2803a; }
+[data-stale="true"] { opacity: 1 !important; transition: none !important; }  /* pas de scintillement pendant le recalcul */
+
+/* ---------- Accessibilité : respecte « réduire les animations » ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
