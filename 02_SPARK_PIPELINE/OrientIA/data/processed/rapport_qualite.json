@@ -1,0 +1,17 @@
+{
+  "lignes_brutes": 100000,
+  "doublons_exacts": 0,
+  "doublons_student_id": 0,
+  "valeurs_nulles": {},
+  "valeurs_hors_bornes": {},
+  "espaces_parasites": {},
+  "modalites": {
+    "region": 12,
+    "bac_type": 8,
+    "chosen_field": 12,
+    "institution_type": 7,
+    "choice_reason": 6
+  },
+  "lignes_propres": 100000,
+  "lignes_supprimees": 0
+}

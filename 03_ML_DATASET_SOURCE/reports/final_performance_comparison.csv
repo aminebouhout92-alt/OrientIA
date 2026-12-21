@@ -1,0 +1,3 @@
+Modele,Accuracy_%,Precision_%,Recall_Success_%,F1_Success_%,Balanced_Accuracy_%,ROC_AUC_%
+Modele A - Avec variables sensibles,63.1,74.61,58.17,65.37,64.32,69.56
+Modele B - Sans variables sensibles,62.69,74.41,57.44,64.83,63.98,68.95

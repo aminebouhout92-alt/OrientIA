@@ -1,0 +1,25 @@
+Modele,Groupe,Effectif,Taux_Faux_Alertes_%,Taux_Echecs_Manques_%,Taux_Alerte_Echec_%
+Modele A,Beni Mellal-Khenifra,10145,50.89,23.54,62.17
+Modele A,Casablanca-Settat,33177,33.77,36.74,44.5
+Modele A,Dakhla-Oued Ed-Dahab,811,42.7,30.43,54.13
+Modele A,Draa-Tafilalet,5806,54.94,18.26,67.22
+Modele A,Fes-Meknes,17786,44.14,28.5,55.34
+Modele A,Guelmim-Oued Noun,2891,48.28,25.2,59.6
+Modele A,Laayoune-Sakia El Hamra,2354,41.0,32.63,51.06
+Modele A,Marrakech-Safi,18281,46.35,26.6,57.63
+Modele A,Oriental,10145,45.04,27.78,56.31
+Modele A,Rabat-Sale-Kenitra,20190,37.41,33.26,48.65
+Modele A,Souss-Massa,12581,43.38,27.6,55.39
+Modele A,Tanger-Tetouan-Al Hoceima,15833,43.9,28.14,55.31
+Modele B,Beni Mellal-Khenifra,10145,48.32,25.75,59.75
+Modele B,Casablanca-Settat,33177,37.53,33.34,48.12
+Modele B,Dakhla-Oued Ed-Dahab,811,43.78,28.12,55.73
+Modele B,Draa-Tafilalet,5806,50.27,21.68,63.12
+Modele B,Fes-Meknes,17786,44.17,29.38,55.0
+Modele B,Guelmim-Oued Noun,2891,45.81,27.63,57.14
+Modele B,Laayoune-Sakia El Hamra,2354,41.62,30.29,52.34
+Modele B,Marrakech-Safi,18281,45.49,28.28,56.43
+Modele B,Oriental,10145,45.01,28.16,56.14
+Modele B,Rabat-Sale-Kenitra,20190,39.39,31.56,50.52
+Modele B,Souss-Massa,12581,43.24,28.64,54.88
+Modele B,Tanger-Tetouan-Al Hoceima,15833,44.3,28.92,55.23

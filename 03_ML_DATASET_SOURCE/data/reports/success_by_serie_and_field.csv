@@ -1,0 +1,210 @@
+﻿serie_bac,filiere_inscrit,nombre_etudiants,taux_reussite
+Arts appliques,BTS_Formation_Prof,232,83.62
+Arts appliques,CPGE,1,100.0
+Arts appliques,ENCG,25,96.0
+Arts appliques,ENS_CRMEF,261,87.36
+Arts appliques,EST_DUT,80,82.5
+Arts appliques,Ecole_Privee,279,82.8
+Arts appliques,Etranger,31,77.42
+Arts appliques,FST,1,0.0
+Arts appliques,Fac_Droit,1124,43.68
+Arts appliques,Fac_Eco_Gestion,466,45.49
+Arts appliques,Fac_Lettres,2979,54.68
+Arts appliques,Fac_Sciences,6,66.67
+Arts appliques,ISPITS_Sante,35,85.71
+Arts appliques,Medecine_Dentaire,1,0.0
+Lettres,Agro_Veterinaire,5,40.0
+Lettres,BTS_Formation_Prof,4086,80.37
+Lettres,CPGE,11,90.91
+Lettres,ENCG,334,86.23
+Lettres,ENS_CRMEF,3737,89.4
+Lettres,EST_DUT,1091,78.64
+Lettres,Ecole_Ingenieurs,8,100.0
+Lettres,Ecole_Privee,3838,79.81
+Lettres,Etranger,498,72.49
+Lettres,FST,9,44.44
+Lettres,Fac_Droit,17178,41.64
+Lettres,Fac_Eco_Gestion,7740,42.82
+Lettres,Fac_Lettres,49118,52.24
+Lettres,Fac_Sciences,32,50.0
+Lettres,ISPITS_Sante,388,85.82
+Lettres,Medecine_Dentaire,3,100.0
+Lettres,Medecine_Pharmacie,3,100.0
+Sciences agronomiques,Agro_Veterinaire,293,82.94
+Sciences agronomiques,BTS_Formation_Prof,1985,78.69
+Sciences agronomiques,CPGE,35,85.71
+Sciences agronomiques,ENCG,84,79.76
+Sciences agronomiques,ENS_CRMEF,163,87.12
+Sciences agronomiques,EST_DUT,1309,73.34
+Sciences agronomiques,Ecole_Ingenieurs,66,78.79
+Sciences agronomiques,Ecole_Privee,1162,75.13
+Sciences agronomiques,Etranger,89,71.91
+Sciences agronomiques,FST,414,64.01
+Sciences agronomiques,Fac_Droit,323,40.87
+Sciences agronomiques,Fac_Eco_Gestion,602,40.86
+Sciences agronomiques,Fac_Lettres,88,51.14
+Sciences agronomiques,Fac_Sciences,4213,38.97
+Sciences agronomiques,ISPITS_Sante,238,88.66
+Sciences agronomiques,Medecine_Dentaire,34,85.29
+Sciences agronomiques,Medecine_Pharmacie,67,80.6
+Sciences de gestion comptable,Agro_Veterinaire,1,100.0
+Sciences de gestion comptable,BTS_Formation_Prof,7007,79.56
+Sciences de gestion comptable,CPGE,119,75.63
+Sciences de gestion comptable,ENCG,3263,87.5
+Sciences de gestion comptable,ENS_CRMEF,695,88.92
+Sciences de gestion comptable,EST_DUT,3906,76.83
+Sciences de gestion comptable,Ecole_Ingenieurs,9,77.78
+Sciences de gestion comptable,Ecole_Privee,5546,79.7
+Sciences de gestion comptable,Etranger,300,69.0
+Sciences de gestion comptable,FST,6,100.0
+Sciences de gestion comptable,Fac_Droit,7988,40.47
+Sciences de gestion comptable,Fac_Eco_Gestion,27796,42.24
+Sciences de gestion comptable,Fac_Lettres,871,53.62
+Sciences de gestion comptable,Fac_Sciences,390,44.87
+Sciences de gestion comptable,ISPITS_Sante,11,90.91
+Sciences de gestion comptable,Medecine_Dentaire,4,100.0
+Sciences de gestion comptable,Medecine_Pharmacie,5,80.0
+Sciences de la charia,Agro_Veterinaire,1,0.0
+Sciences de la charia,BTS_Formation_Prof,901,78.25
+Sciences de la charia,CPGE,3,66.67
+Sciences de la charia,ENCG,54,83.33
+Sciences de la charia,ENS_CRMEF,741,88.66
+Sciences de la charia,EST_DUT,210,76.19
+Sciences de la charia,Ecole_Ingenieurs,1,0.0
+Sciences de la charia,Ecole_Privee,777,78.64
+Sciences de la charia,Etranger,109,61.47
+Sciences de la charia,FST,2,100.0
+Sciences de la charia,Fac_Droit,3656,41.19
+Sciences de la charia,Fac_Eco_Gestion,1682,42.21
+Sciences de la charia,Fac_Lettres,10430,51.06
+Sciences de la charia,Fac_Sciences,5,20.0
+Sciences de la charia,ISPITS_Sante,69,92.75
+Sciences de la charia,Medecine_Pharmacie,1,100.0
+Sciences de la vie et de la terre,Agro_Veterinaire,2349,82.38
+Sciences de la vie et de la terre,BTS_Formation_Prof,21466,78.6
+Sciences de la vie et de la terre,CPGE,3394,78.02
+Sciences de la vie et de la terre,ENCG,2290,87.69
+Sciences de la vie et de la terre,ENS_CRMEF,4560,88.79
+Sciences de la vie et de la terre,EST_DUT,24284,75.38
+Sciences de la vie et de la terre,Ecole_Ingenieurs,3083,83.17
+Sciences de la vie et de la terre,Ecole_Privee,38808,77.9
+Sciences de la vie et de la terre,Etranger,3231,71.9
+Sciences de la vie et de la terre,FST,10564,62.3
+Sciences de la vie et de la terre,Fac_Droit,12900,40.29
+Sciences de la vie et de la terre,Fac_Eco_Gestion,12805,43.6
+Sciences de la vie et de la terre,Fac_Lettres,1900,51.11
+Sciences de la vie et de la terre,Fac_Sciences,128120,42.97
+Sciences de la vie et de la terre,ISPITS_Sante,14236,86.23
+Sciences de la vie et de la terre,Medecine_Dentaire,2527,86.82
+Sciences de la vie et de la terre,Medecine_Pharmacie,6202,86.65
+Sciences economiques,Agro_Veterinaire,21,80.95
+Sciences economiques,BTS_Formation_Prof,5403,77.96
+Sciences economiques,CPGE,238,75.21
+Sciences economiques,ENCG,5262,88.22
+Sciences economiques,ENS_CRMEF,753,91.5
+Sciences economiques,EST_DUT,3413,77.26
+Sciences economiques,Ecole_Ingenieurs,69,82.61
+Sciences economiques,Ecole_Privee,6377,78.97
+Sciences economiques,Etranger,444,71.62
+Sciences economiques,FST,78,69.23
+Sciences economiques,Fac_Droit,12671,40.27
+Sciences economiques,Fac_Eco_Gestion,31519,43.05
+Sciences economiques,Fac_Lettres,879,48.01
+Sciences economiques,Fac_Sciences,887,42.28
+Sciences economiques,ISPITS_Sante,131,84.73
+Sciences economiques,Medecine_Dentaire,4,100.0
+Sciences economiques,Medecine_Pharmacie,2,50.0
+Sciences et technologies electriques,BTS_Formation_Prof,4163,76.48
+Sciences et technologies electriques,CPGE,108,74.07
+Sciences et technologies electriques,ENCG,2,100.0
+Sciences et technologies electriques,ENS_CRMEF,56,89.29
+Sciences et technologies electriques,EST_DUT,3859,72.4
+Sciences et technologies electriques,Ecole_Ingenieurs,222,78.38
+Sciences et technologies electriques,Ecole_Privee,1223,74.16
+Sciences et technologies electriques,Etranger,87,67.82
+Sciences et technologies electriques,FST,214,59.81
+Sciences et technologies electriques,Fac_Droit,228,37.72
+Sciences et technologies electriques,Fac_Eco_Gestion,655,40.31
+Sciences et technologies electriques,Fac_Lettres,114,40.35
+Sciences et technologies electriques,Fac_Sciences,935,36.04
+Sciences et technologies electriques,ISPITS_Sante,2,50.0
+Sciences et technologies mecaniques,BTS_Formation_Prof,2872,75.59
+Sciences et technologies mecaniques,CPGE,52,71.15
+Sciences et technologies mecaniques,ENS_CRMEF,42,92.86
+Sciences et technologies mecaniques,EST_DUT,2645,71.64
+Sciences et technologies mecaniques,Ecole_Ingenieurs,130,76.15
+Sciences et technologies mecaniques,Ecole_Privee,819,72.04
+Sciences et technologies mecaniques,Etranger,56,48.21
+Sciences et technologies mecaniques,FST,139,56.83
+Sciences et technologies mecaniques,Fac_Droit,166,34.94
+Sciences et technologies mecaniques,Fac_Eco_Gestion,477,34.38
+Sciences et technologies mecaniques,Fac_Lettres,74,48.65
+Sciences et technologies mecaniques,Fac_Sciences,595,40.17
+Sciences et technologies mecaniques,Medecine_Pharmacie,1,100.0
+Sciences humaines,Agro_Veterinaire,3,100.0
+Sciences humaines,BTS_Formation_Prof,2941,78.0
+Sciences humaines,CPGE,2,100.0
+Sciences humaines,ENCG,197,90.86
+Sciences humaines,ENS_CRMEF,2558,88.62
+Sciences humaines,EST_DUT,758,78.36
+Sciences humaines,Ecole_Ingenieurs,1,100.0
+Sciences humaines,Ecole_Privee,2767,79.94
+Sciences humaines,Etranger,321,66.04
+Sciences humaines,FST,8,50.0
+Sciences humaines,Fac_Droit,12363,40.98
+Sciences humaines,Fac_Eco_Gestion,5533,41.5
+Sciences humaines,Fac_Lettres,35204,51.44
+Sciences humaines,Fac_Sciences,18,33.33
+Sciences humaines,ISPITS_Sante,240,87.08
+Sciences humaines,Medecine_Dentaire,1,0.0
+Sciences mathematiques A,Agro_Veterinaire,217,84.79
+Sciences mathematiques A,BTS_Formation_Prof,2393,77.43
+Sciences mathematiques A,CPGE,10275,81.11
+Sciences mathematiques A,ENCG,1643,89.29
+Sciences mathematiques A,ENS_CRMEF,350,87.43
+Sciences mathematiques A,EST_DUT,14240,76.01
+Sciences mathematiques A,Ecole_Ingenieurs,9068,84.68
+Sciences mathematiques A,Ecole_Privee,18273,78.03
+Sciences mathematiques A,Etranger,2616,73.78
+Sciences mathematiques A,FST,3408,65.35
+Sciences mathematiques A,Fac_Droit,832,40.5
+Sciences mathematiques A,Fac_Eco_Gestion,1335,43.82
+Sciences mathematiques A,Fac_Lettres,284,54.93
+Sciences mathematiques A,Fac_Sciences,32634,44.35
+Sciences mathematiques A,ISPITS_Sante,215,89.77
+Sciences mathematiques A,Medecine_Dentaire,586,87.37
+Sciences mathematiques A,Medecine_Pharmacie,1706,88.04
+Sciences mathematiques B,Agro_Veterinaire,91,84.62
+Sciences mathematiques B,BTS_Formation_Prof,1074,77.75
+Sciences mathematiques B,CPGE,3892,79.73
+Sciences mathematiques B,ENCG,648,86.57
+Sciences mathematiques B,ENS_CRMEF,116,90.52
+Sciences mathematiques B,EST_DUT,6454,74.78
+Sciences mathematiques B,Ecole_Ingenieurs,3421,84.3
+Sciences mathematiques B,Ecole_Privee,8124,76.82
+Sciences mathematiques B,Etranger,1032,73.55
+Sciences mathematiques B,FST,1383,64.06
+Sciences mathematiques B,Fac_Droit,375,41.33
+Sciences mathematiques B,Fac_Eco_Gestion,638,43.1
+Sciences mathematiques B,Fac_Lettres,131,54.96
+Sciences mathematiques B,Fac_Sciences,15222,42.23
+Sciences mathematiques B,ISPITS_Sante,105,87.62
+Sciences mathematiques B,Medecine_Dentaire,228,88.6
+Sciences mathematiques B,Medecine_Pharmacie,588,90.48
+Sciences physiques,Agro_Veterinaire,820,82.93
+Sciences physiques,BTS_Formation_Prof,13289,77.8
+Sciences physiques,CPGE,11280,78.68
+Sciences physiques,ENCG,3935,87.9
+Sciences physiques,ENS_CRMEF,1557,89.15
+Sciences physiques,EST_DUT,41053,74.55
+Sciences physiques,Ecole_Ingenieurs,13451,83.0
+Sciences physiques,Ecole_Privee,32403,77.49
+Sciences physiques,Etranger,2962,72.21
+Sciences physiques,FST,9163,62.94
+Sciences physiques,Fac_Droit,5168,40.77
+Sciences physiques,Fac_Eco_Gestion,5093,42.31
+Sciences physiques,Fac_Lettres,1052,51.24
+Sciences physiques,Fac_Sciences,82719,42.09
+Sciences physiques,ISPITS_Sante,2937,85.5
+Sciences physiques,Medecine_Dentaire,1366,88.21
+Sciences physiques,Medecine_Pharmacie,3110,86.46

@@ -1,0 +1,67 @@
+﻿filiere_inscrit,categorie_moyenne,nombre_etudiants,nombre_reussites,taux_reussite,nombre_echecs
+Agro_Veterinaire,Moyen,165,104,63.03,61
+Agro_Veterinaire,Bien,1181,904,76.55,277
+Agro_Veterinaire,Tres bien,1848,1566,84.74,282
+Agro_Veterinaire,Excellent,607,568,93.57,39
+BTS_Formation_Prof,Moyen,39344,28781,73.15,10563
+BTS_Formation_Prof,Bien,23326,19651,84.25,3675
+BTS_Formation_Prof,Tres bien,4852,4375,90.17,477
+BTS_Formation_Prof,Excellent,290,273,94.14,17
+CPGE,Moyen,1681,956,56.87,725
+CPGE,Bien,9702,6962,71.76,2740
+CPGE,Tres bien,12982,10816,83.32,2166
+CPGE,Excellent,5045,4657,92.31,388
+ENCG,Moyen,2200,1667,75.77,533
+ENCG,Bien,7671,6571,85.66,1100
+ENCG,Tres bien,6399,5947,92.94,452
+ENCG,Excellent,1467,1412,96.25,55
+ENS_CRMEF,Moyen,6312,5371,85.09,941
+ENS_CRMEF,Bien,6965,6316,90.68,649
+ENS_CRMEF,Tres bien,2105,1992,94.63,113
+ENS_CRMEF,Excellent,207,200,96.62,7
+EST_DUT,Moyen,49903,32694,65.52,17209
+EST_DUT,Bien,40579,33111,81.6,7468
+EST_DUT,Tres bien,11721,10656,90.91,1065
+EST_DUT,Excellent,1099,1067,97.09,32
+Ecole_Ingenieurs,Moyen,2370,1488,62.78,882
+Ecole_Ingenieurs,Bien,10708,8474,79.14,2234
+Ecole_Ingenieurs,Tres bien,12116,10641,87.83,1475
+Ecole_Ingenieurs,Excellent,4335,4086,94.26,249
+Ecole_Privee,Moyen,61934,44426,71.73,17508
+Ecole_Privee,Bien,44603,36797,82.5,7806
+Ecole_Privee,Tres bien,12669,11426,90.19,1243
+Ecole_Privee,Excellent,1190,1133,95.21,57
+Etranger,Moyen,2698,1497,55.49,1201
+Etranger,Bien,5469,3919,71.66,1550
+Etranger,Tres bien,3015,2518,83.52,497
+Etranger,Excellent,594,556,93.6,38
+FST,Moyen,6322,2708,42.83,3614
+FST,Bien,12076,7597,62.91,4479
+FST,Tres bien,5931,4723,79.63,1208
+FST,Excellent,1060,975,91.98,85
+Fac_Droit,Moyen,48333,15882,32.86,32451
+Fac_Droit,Bien,22383,11704,52.29,10679
+Fac_Droit,Tres bien,4010,2831,70.6,1179
+Fac_Droit,Excellent,246,208,84.55,38
+Fac_Eco_Gestion,Moyen,61485,20435,33.24,41050
+Fac_Eco_Gestion,Bien,29186,16298,55.84,12888
+Fac_Eco_Gestion,Tres bien,5332,4077,76.46,1255
+Fac_Eco_Gestion,Excellent,338,303,89.64,35
+Fac_Lettres,Moyen,71800,32385,45.1,39415
+Fac_Lettres,Bien,27322,17840,65.3,9482
+Fac_Lettres,Tres bien,3814,3085,80.89,729
+Fac_Lettres,Excellent,188,167,88.83,21
+Fac_Sciences,Moyen,152762,48419,31.7,104343
+Fac_Sciences,Bien,90260,48079,53.27,42181
+Fac_Sciences,Tres bien,21188,15668,73.95,5520
+Fac_Sciences,Excellent,1566,1395,89.08,171
+ISPITS_Sante,Moyen,6750,5380,79.7,1370
+ISPITS_Sante,Bien,8488,7506,88.43,982
+ISPITS_Sante,Tres bien,3008,2802,93.15,206
+ISPITS_Sante,Excellent,361,353,97.78,8
+Medecine_Dentaire,Bien,964,765,79.36,199
+Medecine_Dentaire,Tres bien,2367,2088,88.21,279
+Medecine_Dentaire,Excellent,1325,1232,92.98,93
+Medecine_Pharmacie,Bien,1398,1054,75.39,344
+Medecine_Pharmacie,Tres bien,5667,4869,85.92,798
+Medecine_Pharmacie,Excellent,4525,4183,92.44,342

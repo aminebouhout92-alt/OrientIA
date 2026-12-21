@@ -1,0 +1,5 @@
+Modele,Groupe,Effectif,Taux_Faux_Alertes_%,Taux_Echecs_Manques_%,Taux_Alerte_Echec_%
+Modele A,prive,18156,15.65,62.78,21.36
+Modele A,public,131844,46.4,26.66,57.72
+Modele B,prive,18156,27.14,45.3,34.43
+Modele B,public,131844,45.25,28.1,56.44

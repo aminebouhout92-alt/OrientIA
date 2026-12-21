@@ -1,0 +1,3 @@
+Modele,Brier_Score,Log_Loss
+Random Forest Original,0.21340286136036074,0.6137143462112677
+Random Forest Calibre,0.21361872815721358,0.6145386893913806

@@ -1,0 +1,5 @@
+Modele,Groupe,Effectif,Taux_Faux_Alertes_%,Taux_Echecs_Manques_%,Taux_Alerte_Echec_%
+Modele A,rural,33358,65.44,13.3,76.16
+Modele A,urbain,116642,36.5,35.84,46.78
+Modele B,rural,33358,53.54,22.33,65.71
+Modele B,urbain,116642,40.08,32.25,50.37

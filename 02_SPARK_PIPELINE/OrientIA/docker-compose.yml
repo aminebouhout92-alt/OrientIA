@@ -1,0 +1,67 @@
+# Cluster Hadoop (HDFS) + Spark pour OrientIA
+# Lancer :  docker compose up -d
+# UI : HDFS http://localhost:9870 | Spark master http://localhost:8080
+services:
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: namenode
+    environment:
+      - CLUSTER_NAME=orientia
+      - HDFS_CONF_dfs_replication=1
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+    ports: ["9870:9870", "9000:9000"]
+    volumes: [hdfs_name:/hadoop/dfs/name]
+
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: datanode
+    environment:
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+    depends_on: [namenode]
+    volumes: [hdfs_data:/hadoop/dfs/data]
+
+  spark-master:
+    image: apache/spark:3.5.3-python3
+    container_name: spark-master
+    ports: ["8081:8080", "7077:7077"]
+    volumes: [../../:/workspace]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master"]
+
+  spark-worker:
+    image: apache/spark:3.5.3-python3
+    container_name: spark-worker
+    depends_on: [spark-master]
+    volumes: [../../:/workspace]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077"]
+
+
+
+  # Lance le pipeline DANS le réseau Docker (accès au datanode) :
+  #   docker compose run --rm pipeline
+  pipeline:
+    image: apache/spark:3.5.3-python3
+    profiles: ["pipeline"]
+    depends_on:
+      namenode:
+        condition: service_started
+      datanode:
+        condition: service_started
+      spark-master:
+        condition: service_started
+    working_dir: /workspace/02_SPARK_PIPELINE/OrientIA
+    user: root
+    environment:
+      - ORIENTIA_MODE=hdfs
+      - ORIENTIA_HDFS_URI=hdfs://namenode:9000
+      - ORIENTIA_SPARK_MASTER=spark://spark-master:7077
+      - ORIENTIA_PROJECT_ROOT=/workspace
+    volumes:
+      - ../../:/workspace
+    command:
+      - /bin/bash
+      - -lc
+      - python3 -m pip install -q -r /workspace/02_SPARK_PIPELINE/OrientIA/requirements-spark.txt && /opt/spark/bin/spark-submit /workspace/02_SPARK_PIPELINE/OrientIA/src/run_pipeline.py
+
+volumes:
+  hdfs_name:
+  hdfs_data:

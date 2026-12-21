@@ -1,0 +1,9 @@
+Dimension,Modele,Ecart_Faux_Alertes,Ecart_Echecs_Manques
+sexe,Modele A,12.14,10.57
+sexe,Modele B,3.72,2.51
+milieu,Modele A,28.94,22.54
+milieu,Modele B,13.46,9.92
+region,Modele A,21.17,18.48
+region,Modele B,12.74,11.66
+type_lycee,Modele A,30.75,36.12
+type_lycee,Modele B,18.11,17.2

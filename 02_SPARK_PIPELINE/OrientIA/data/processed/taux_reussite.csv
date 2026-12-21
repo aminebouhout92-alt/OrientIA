@@ -1,0 +1,145 @@
+﻿region,filiere,taux,effectif
+Beni Mellal-Khenifra,Agronomie,58.3,645
+Beni Mellal-Khenifra,Architecture,62.7,284
+Beni Mellal-Khenifra,Biologie,62.1,728
+Beni Mellal-Khenifra,Data Science,63.3,493
+Beni Mellal-Khenifra,Droit,58.6,700
+Beni Mellal-Khenifra,Economie,64.1,516
+Beni Mellal-Khenifra,Education,61.1,820
+Beni Mellal-Khenifra,Gestion,61.2,760
+Beni Mellal-Khenifra,Informatique,60.5,1008
+Beni Mellal-Khenifra,Ingenierie,61.1,797
+Beni Mellal-Khenifra,Marketing,58.1,616
+Beni Mellal-Khenifra,Medecine,57.2,907
+Casablanca-Settat,Agronomie,56.8,614
+Casablanca-Settat,Architecture,59.9,284
+Casablanca-Settat,Biologie,60.3,741
+Casablanca-Settat,Data Science,57.2,498
+Casablanca-Settat,Droit,59.4,650
+Casablanca-Settat,Economie,57.3,490
+Casablanca-Settat,Education,62.1,817
+Casablanca-Settat,Gestion,61.2,779
+Casablanca-Settat,Informatique,59.1,979
+Casablanca-Settat,Ingenierie,63.5,833
+Casablanca-Settat,Marketing,60.0,637
+Casablanca-Settat,Medecine,55.8,953
+Dakhla-Oued Ed-Dahab,Agronomie,60.3,615
+Dakhla-Oued Ed-Dahab,Architecture,58.8,306
+Dakhla-Oued Ed-Dahab,Biologie,59.0,786
+Dakhla-Oued Ed-Dahab,Data Science,60.4,500
+Dakhla-Oued Ed-Dahab,Droit,60.6,642
+Dakhla-Oued Ed-Dahab,Economie,63.1,483
+Dakhla-Oued Ed-Dahab,Education,59.1,771
+Dakhla-Oued Ed-Dahab,Gestion,57.8,759
+Dakhla-Oued Ed-Dahab,Informatique,60.7,983
+Dakhla-Oued Ed-Dahab,Ingenierie,59.6,851
+Dakhla-Oued Ed-Dahab,Marketing,57.4,674
+Dakhla-Oued Ed-Dahab,Medecine,58.6,950
+Draa-Tafilalet,Agronomie,59.4,641
+Draa-Tafilalet,Architecture,57.6,276
+Draa-Tafilalet,Biologie,60.4,709
+Draa-Tafilalet,Data Science,60.4,482
+Draa-Tafilalet,Droit,59.3,651
+Draa-Tafilalet,Economie,63.1,509
+Draa-Tafilalet,Education,62.8,793
+Draa-Tafilalet,Gestion,57.6,740
+Draa-Tafilalet,Informatique,56.3,996
+Draa-Tafilalet,Ingenierie,60.5,805
+Draa-Tafilalet,Marketing,61.8,638
+Draa-Tafilalet,Medecine,59.3,923
+Fes-Meknes,Agronomie,60.6,672
+Fes-Meknes,Architecture,61.5,304
+Fes-Meknes,Biologie,60.2,719
+Fes-Meknes,Data Science,61.5,496
+Fes-Meknes,Droit,58.1,690
+Fes-Meknes,Economie,58.5,487
+Fes-Meknes,Education,59.8,869
+Fes-Meknes,Gestion,63.7,753
+Fes-Meknes,Informatique,59.5,972
+Fes-Meknes,Ingenierie,62.7,896
+Fes-Meknes,Marketing,62.4,689
+Fes-Meknes,Medecine,61.1,983
+Guelmim-Oued Noun,Agronomie,58.3,635
+Guelmim-Oued Noun,Architecture,63.3,281
+Guelmim-Oued Noun,Biologie,58.9,715
+Guelmim-Oued Noun,Data Science,58.6,524
+Guelmim-Oued Noun,Droit,56.9,650
+Guelmim-Oued Noun,Economie,61.7,525
+Guelmim-Oued Noun,Education,59.4,826
+Guelmim-Oued Noun,Gestion,63.4,775
+Guelmim-Oued Noun,Informatique,60.7,966
+Guelmim-Oued Noun,Ingenierie,61.3,852
+Guelmim-Oued Noun,Marketing,63.7,659
+Guelmim-Oued Noun,Medecine,59.2,925
+Laayoune-Sakia El Hamra,Agronomie,56.7,649
+Laayoune-Sakia El Hamra,Architecture,57.9,297
+Laayoune-Sakia El Hamra,Biologie,64.8,745
+Laayoune-Sakia El Hamra,Data Science,60.8,526
+Laayoune-Sakia El Hamra,Droit,61.0,666
+Laayoune-Sakia El Hamra,Economie,65.8,482
+Laayoune-Sakia El Hamra,Education,58.6,817
+Laayoune-Sakia El Hamra,Gestion,59.1,719
+Laayoune-Sakia El Hamra,Informatique,58.9,983
+Laayoune-Sakia El Hamra,Ingenierie,61.8,846
+Laayoune-Sakia El Hamra,Marketing,61.1,738
+Laayoune-Sakia El Hamra,Medecine,62.1,915
+Marrakech-Safi,Agronomie,59.4,663
+Marrakech-Safi,Architecture,55.8,308
+Marrakech-Safi,Biologie,58.9,722
+Marrakech-Safi,Data Science,60.1,521
+Marrakech-Safi,Droit,57.4,676
+Marrakech-Safi,Economie,66.2,523
+Marrakech-Safi,Education,58.3,780
+Marrakech-Safi,Gestion,61.9,750
+Marrakech-Safi,Informatique,58.4,940
+Marrakech-Safi,Ingenierie,60.7,828
+Marrakech-Safi,Marketing,63.5,650
+Marrakech-Safi,Medecine,59.6,997
+Oriental,Agronomie,59.0,663
+Oriental,Architecture,64.4,292
+Oriental,Biologie,60.8,771
+Oriental,Data Science,56.6,542
+Oriental,Droit,61.6,674
+Oriental,Economie,64.3,456
+Oriental,Education,59.2,846
+Oriental,Gestion,59.8,722
+Oriental,Informatique,60.0,966
+Oriental,Ingenierie,58.2,827
+Oriental,Marketing,62.2,687
+Oriental,Medecine,57.7,1003
+Rabat-Sale-Kenitra,Agronomie,60.5,615
+Rabat-Sale-Kenitra,Architecture,60.5,294
+Rabat-Sale-Kenitra,Biologie,60.6,785
+Rabat-Sale-Kenitra,Data Science,62.8,511
+Rabat-Sale-Kenitra,Droit,60.2,650
+Rabat-Sale-Kenitra,Economie,60.7,517
+Rabat-Sale-Kenitra,Education,59.2,796
+Rabat-Sale-Kenitra,Gestion,62.5,728
+Rabat-Sale-Kenitra,Informatique,62.5,963
+Rabat-Sale-Kenitra,Ingenierie,59.9,857
+Rabat-Sale-Kenitra,Marketing,62.3,653
+Rabat-Sale-Kenitra,Medecine,58.6,981
+Souss-Massa,Agronomie,62.0,623
+Souss-Massa,Architecture,59.6,319
+Souss-Massa,Biologie,57.3,696
+Souss-Massa,Data Science,60.4,502
+Souss-Massa,Droit,59.4,683
+Souss-Massa,Economie,62.6,487
+Souss-Massa,Education,57.9,821
+Souss-Massa,Gestion,59.7,732
+Souss-Massa,Informatique,62.7,939
+Souss-Massa,Ingenierie,61.0,830
+Souss-Massa,Marketing,60.2,665
+Souss-Massa,Medecine,55.0,991
+Tanger-Tetouan-Al Hoceima,Agronomie,62.3,637
+Tanger-Tetouan-Al Hoceima,Architecture,62.0,303
+Tanger-Tetouan-Al Hoceima,Biologie,58.7,722
+Tanger-Tetouan-Al Hoceima,Data Science,61.1,517
+Tanger-Tetouan-Al Hoceima,Droit,61.5,613
+Tanger-Tetouan-Al Hoceima,Economie,56.1,469
+Tanger-Tetouan-Al Hoceima,Education,59.7,824
+Tanger-Tetouan-Al Hoceima,Gestion,59.0,714
+Tanger-Tetouan-Al Hoceima,Informatique,59.8,963
+Tanger-Tetouan-Al Hoceima,Ingenierie,60.3,860
+Tanger-Tetouan-Al Hoceima,Marketing,60.3,667
+Tanger-Tetouan-Al Hoceima,Medecine,57.0,988

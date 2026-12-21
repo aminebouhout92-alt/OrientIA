@@ -1,0 +1,24 @@
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.vscode/
+
+# Data and generated artifacts
+03_ML_DATASET_SOURCE/data/raw/
+**/data/raw/
+*.rar
+*.gz
+03_ML_DATASET_SOURCE/.venv*/
+03_ML_DATASET_SOURCE/src/.venv/
+02_SPARK_PIPELINE/**/spark_clean/
+02_SPARK_PIPELINE/**/spark_out/
+01_APPLICATION_GITHUB/data/raw/
+01_APPLICATION_GITHUB/data/integration_staging/
+
+# Local Docker and notebook artifacts
+.ipynb_checkpoints/
+*.log

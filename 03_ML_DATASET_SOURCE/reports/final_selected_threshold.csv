@@ -1,0 +1,2 @@
+Threshold,Recall_Echec_%,Precision_Echec_%,F1_Echec_%,Recall_Success_%,F1_Success_%,Balanced_Accuracy_%,Accuracy_%
+0.6,70.09,52.64,60.12,57.72,64.94,63.91,62.69

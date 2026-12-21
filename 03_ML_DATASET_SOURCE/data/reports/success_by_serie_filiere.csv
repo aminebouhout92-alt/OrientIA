@@ -1,0 +1,153 @@
+serie_bac,filiere_inscrit,effectif,taux_reussite
+Sciences economiques,ENS_CRMEF,753,91.50066401062416
+Sciences humaines,ENCG,197,90.86294416243655
+Sciences mathematiques B,ENS_CRMEF,116,90.51724137931035
+Sciences mathematiques B,Medecine_Pharmacie,588,90.47619047619048
+Sciences mathematiques A,ISPITS_Sante,215,89.76744186046511
+Lettres,ENS_CRMEF,3737,89.40326465078941
+Sciences mathematiques A,ENCG,1643,89.28788800973828
+Sciences physiques,ENS_CRMEF,1557,89.14579319203597
+Sciences de gestion comptable,ENS_CRMEF,695,88.92086330935251
+Sciences de la vie et de la terre,ENS_CRMEF,4560,88.79385964912281
+Sciences de la charia,ENS_CRMEF,741,88.66396761133603
+Sciences agronomiques,ISPITS_Sante,238,88.65546218487394
+Sciences humaines,ENS_CRMEF,2558,88.62392494136043
+Sciences mathematiques B,Medecine_Dentaire,228,88.59649122807018
+Sciences economiques,ENCG,5262,88.21740782972253
+Sciences physiques,Medecine_Dentaire,1366,88.21376281112738
+Sciences mathematiques A,Medecine_Pharmacie,1706,88.042203985932
+Sciences physiques,ENCG,3935,87.90343074968234
+Sciences de la vie et de la terre,ENCG,2290,87.68558951965065
+Sciences mathematiques B,ISPITS_Sante,105,87.61904761904762
+Sciences de gestion comptable,ENCG,3263,87.49616916947595
+Sciences mathematiques A,ENS_CRMEF,350,87.42857142857143
+Sciences mathematiques A,Medecine_Dentaire,586,87.37201365187714
+Arts appliques,ENS_CRMEF,261,87.35632183908046
+Sciences agronomiques,ENS_CRMEF,163,87.11656441717791
+Sciences humaines,ISPITS_Sante,240,87.08333333333333
+Sciences de la vie et de la terre,Medecine_Dentaire,2527,86.82231895528294
+Sciences de la vie et de la terre,Medecine_Pharmacie,6202,86.64946791357626
+Sciences mathematiques B,ENCG,648,86.57407407407408
+Sciences physiques,Medecine_Pharmacie,3110,86.46302250803859
+Sciences de la vie et de la terre,ISPITS_Sante,14236,86.23208766507446
+Lettres,ENCG,334,86.22754491017965
+Lettres,ISPITS_Sante,388,85.82474226804123
+Sciences physiques,ISPITS_Sante,2937,85.49540347293157
+Sciences mathematiques A,Agro_Veterinaire,217,84.7926267281106
+Sciences economiques,ISPITS_Sante,131,84.7328244274809
+Sciences mathematiques A,Ecole_Ingenieurs,9068,84.68239964711071
+Sciences mathematiques B,Ecole_Ingenieurs,3421,84.30283542823736
+Arts appliques,BTS_Formation_Prof,232,83.62068965517241
+Sciences de la vie et de la terre,Ecole_Ingenieurs,3083,83.16574764839442
+Sciences physiques,Ecole_Ingenieurs,13451,82.99754665080663
+Sciences agronomiques,Agro_Veterinaire,293,82.93515358361775
+Sciences physiques,Agro_Veterinaire,820,82.92682926829268
+Arts appliques,Ecole_Privee,279,82.79569892473118
+Sciences de la vie et de la terre,Agro_Veterinaire,2349,82.37547892720306
+Sciences mathematiques A,CPGE,10275,81.10948905109488
+Lettres,BTS_Formation_Prof,4086,80.37200195790504
+Sciences humaines,Ecole_Privee,2767,79.94217564148897
+Lettres,Ecole_Privee,3838,79.80719124544034
+Sciences mathematiques B,CPGE,3892,79.72764645426516
+Sciences de gestion comptable,Ecole_Privee,5546,79.69707897583844
+Sciences de gestion comptable,BTS_Formation_Prof,7007,79.56329384900813
+Sciences economiques,Ecole_Privee,6377,78.97130312058962
+Sciences agronomiques,BTS_Formation_Prof,1985,78.69017632241814
+Sciences physiques,CPGE,11280,78.6790780141844
+Lettres,EST_DUT,1091,78.64344637946837
+Sciences de la charia,Ecole_Privee,777,78.63577863577864
+Sciences de la vie et de la terre,BTS_Formation_Prof,21466,78.59871424578402
+Sciences et technologies electriques,Ecole_Ingenieurs,222,78.37837837837837
+Sciences humaines,EST_DUT,758,78.3641160949868
+Sciences de la charia,BTS_Formation_Prof,901,78.24639289678136
+Sciences mathematiques A,Ecole_Privee,18273,78.02769112898812
+Sciences de la vie et de la terre,CPGE,3394,78.02003535651149
+Sciences humaines,BTS_Formation_Prof,2941,78.00068004080245
+Sciences economiques,BTS_Formation_Prof,5403,77.95669072737368
+Sciences de la vie et de la terre,Ecole_Privee,38808,77.89888682745826
+Sciences physiques,BTS_Formation_Prof,13289,77.80118895326962
+Sciences mathematiques B,BTS_Formation_Prof,1074,77.74674115456239
+Sciences physiques,Ecole_Privee,32403,77.48973860445021
+Sciences mathematiques A,BTS_Formation_Prof,2393,77.43418303384873
+Sciences economiques,EST_DUT,3413,77.26340462935833
+Sciences de gestion comptable,EST_DUT,3906,76.8305171530978
+Sciences mathematiques B,Ecole_Privee,8124,76.82176267848351
+Sciences et technologies electriques,BTS_Formation_Prof,4163,76.48330530867163
+Sciences de la charia,EST_DUT,210,76.19047619047619
+Sciences et technologies mecaniques,Ecole_Ingenieurs,130,76.15384615384615
+Sciences mathematiques A,EST_DUT,14240,76.01123595505618
+Sciences de gestion comptable,CPGE,119,75.63025210084034
+Sciences et technologies mecaniques,BTS_Formation_Prof,2872,75.59192200557104
+Sciences de la vie et de la terre,EST_DUT,24284,75.38296820952067
+Sciences economiques,CPGE,238,75.21008403361344
+Sciences agronomiques,Ecole_Privee,1162,75.12908777969018
+Sciences mathematiques B,EST_DUT,6454,74.7753331267431
+Sciences physiques,EST_DUT,41053,74.55484373858184
+Sciences et technologies electriques,Ecole_Privee,1223,74.16189697465249
+Sciences et technologies electriques,CPGE,108,74.07407407407408
+Sciences mathematiques A,Etranger,2616,73.77675840978594
+Sciences mathematiques B,Etranger,1032,73.54651162790698
+Sciences agronomiques,EST_DUT,1309,73.33842627960276
+Lettres,Etranger,498,72.48995983935743
+Sciences et technologies electriques,EST_DUT,3859,72.40217672972273
+Sciences physiques,Etranger,2962,72.21471978392978
+Sciences et technologies mecaniques,Ecole_Privee,819,72.03907203907204
+Sciences de la vie et de la terre,Etranger,3231,71.89724543484989
+Sciences et technologies mecaniques,EST_DUT,2645,71.64461247637051
+Sciences economiques,Etranger,444,71.62162162162163
+Sciences de gestion comptable,Etranger,300,69.0
+Sciences humaines,Etranger,321,66.04361370716511
+Sciences mathematiques A,FST,3408,65.34624413145539
+Sciences mathematiques B,FST,1383,64.06362979031091
+Sciences agronomiques,FST,414,64.00966183574879
+Sciences physiques,FST,9163,62.937902433700756
+Sciences de la vie et de la terre,FST,10564,62.296478606588416
+Sciences de la charia,Etranger,109,61.46788990825688
+Sciences et technologies electriques,FST,214,59.813084112149525
+Sciences et technologies mecaniques,FST,139,56.83453237410072
+Sciences mathematiques B,Fac_Lettres,131,54.961832061068705
+Sciences mathematiques A,Fac_Lettres,284,54.929577464788736
+Arts appliques,Fac_Lettres,2979,54.68277945619335
+Sciences de gestion comptable,Fac_Lettres,871,53.61653272101034
+Lettres,Fac_Lettres,49118,52.241540779347694
+Sciences humaines,Fac_Lettres,35204,51.437336666287926
+Sciences physiques,Fac_Lettres,1052,51.235741444866925
+Sciences de la vie et de la terre,Fac_Lettres,1900,51.10526315789473
+Sciences de la charia,Fac_Lettres,10430,51.06423777564717
+Sciences economiques,Fac_Lettres,879,48.009101251422074
+Arts appliques,Fac_Eco_Gestion,466,45.493562231759654
+Sciences de gestion comptable,Fac_Sciences,390,44.871794871794876
+Sciences mathematiques A,Fac_Sciences,32634,44.346387203530064
+Sciences mathematiques A,Fac_Eco_Gestion,1335,43.82022471910113
+Arts appliques,Fac_Droit,1124,43.68327402135231
+Sciences de la vie et de la terre,Fac_Eco_Gestion,12805,43.60015618898868
+Sciences mathematiques B,Fac_Eco_Gestion,638,43.103448275862064
+Sciences economiques,Fac_Eco_Gestion,31519,43.04705098512009
+Sciences de la vie et de la terre,Fac_Sciences,128120,42.96596940368404
+Lettres,Fac_Eco_Gestion,7740,42.81653746770026
+Sciences physiques,Fac_Eco_Gestion,5093,42.31297859807579
+Sciences economiques,Fac_Sciences,887,42.27733934611049
+Sciences de gestion comptable,Fac_Eco_Gestion,27796,42.239890631745574
+Sciences mathematiques B,Fac_Sciences,15222,42.22835369859414
+Sciences de la charia,Fac_Eco_Gestion,1682,42.21165279429251
+Sciences physiques,Fac_Sciences,82719,42.091901497842095
+Lettres,Fac_Droit,17178,41.64047036907672
+Sciences humaines,Fac_Eco_Gestion,5533,41.496475691306706
+Sciences mathematiques B,Fac_Droit,375,41.333333333333336
+Sciences de la charia,Fac_Droit,3656,41.1925601750547
+Sciences humaines,Fac_Droit,12363,40.97710911591037
+Sciences agronomiques,Fac_Droit,323,40.86687306501548
+Sciences agronomiques,Fac_Eco_Gestion,602,40.863787375415285
+Sciences physiques,Fac_Droit,5168,40.77012383900929
+Sciences mathematiques A,Fac_Droit,832,40.50480769230769
+Sciences de gestion comptable,Fac_Droit,7988,40.47320981472208
+Sciences et technologies electriques,Fac_Lettres,114,40.35087719298245
+Sciences et technologies electriques,Fac_Eco_Gestion,655,40.30534351145038
+Sciences de la vie et de la terre,Fac_Droit,12900,40.29457364341085
+Sciences economiques,Fac_Droit,12671,40.27306447794176
+Sciences et technologies mecaniques,Fac_Sciences,595,40.168067226890756
+Sciences agronomiques,Fac_Sciences,4213,38.97460242107761
+Sciences et technologies electriques,Fac_Droit,228,37.719298245614034
+Sciences et technologies electriques,Fac_Sciences,935,36.0427807486631
+Sciences et technologies mecaniques,Fac_Droit,166,34.93975903614458
+Sciences et technologies mecaniques,Fac_Eco_Gestion,477,34.38155136268344

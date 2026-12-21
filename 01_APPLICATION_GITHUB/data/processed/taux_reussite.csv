@@ -1,0 +1,205 @@
+region,filiere,taux,effectif
+Beni Mellal-Khenifra,Agro_Veterinaire,81.61,223
+Beni Mellal-Khenifra,BTS_Formation_Prof,76.74,4664
+Beni Mellal-Khenifra,CPGE,76.39,1491
+Beni Mellal-Khenifra,ENCG,86.09,1057
+Beni Mellal-Khenifra,ENS_CRMEF,87.07,1075
+Beni Mellal-Khenifra,EST_DUT,72.41,6984
+Beni Mellal-Khenifra,Ecole_Ingenieurs,80.53,1556
+Beni Mellal-Khenifra,Ecole_Privee,75.38,7539
+Beni Mellal-Khenifra,Etranger,68.03,613
+Beni Mellal-Khenifra,FST,59.06,1561
+Beni Mellal-Khenifra,Fac_Droit,38.96,5495
+Beni Mellal-Khenifra,Fac_Eco_Gestion,39.58,7023
+Beni Mellal-Khenifra,Fac_Lettres,49.38,7956
+Beni Mellal-Khenifra,Fac_Sciences,38.64,18068
+Beni Mellal-Khenifra,ISPITS_Sante,85.07,1152
+Beni Mellal-Khenifra,Medecine_Dentaire,85.71,252
+Beni Mellal-Khenifra,Medecine_Pharmacie,84.44,527
+Casablanca-Settat,Agro_Veterinaire,86.29,999
+Casablanca-Settat,BTS_Formation_Prof,79.91,14423
+Casablanca-Settat,CPGE,81.82,7827
+Casablanca-Settat,ENCG,89.53,4401
+Casablanca-Settat,ENS_CRMEF,90.21,3290
+Casablanca-Settat,EST_DUT,77.08,23039
+Casablanca-Settat,Ecole_Ingenieurs,85.12,7791
+Casablanca-Settat,Ecole_Privee,80.05,28528
+Casablanca-Settat,Etranger,76.1,3230
+Casablanca-Settat,FST,66.97,6140
+Casablanca-Settat,Fac_Droit,44.17,15303
+Casablanca-Settat,Fac_Eco_Gestion,45.73,19816
+Casablanca-Settat,Fac_Lettres,54.67,20039
+Casablanca-Settat,Fac_Sciences,45.81,58341
+Casablanca-Settat,ISPITS_Sante,87.65,4267
+Casablanca-Settat,Medecine_Dentaire,89.31,1328
+Casablanca-Settat,Medecine_Pharmacie,88.29,3432
+Dakhla-Oued Ed-Dahab,Agro_Veterinaire,66.67,18
+Dakhla-Oued Ed-Dahab,BTS_Formation_Prof,78.78,344
+Dakhla-Oued Ed-Dahab,CPGE,79.5,161
+Dakhla-Oued Ed-Dahab,ENCG,84.38,96
+Dakhla-Oued Ed-Dahab,ENS_CRMEF,88.16,76
+Dakhla-Oued Ed-Dahab,EST_DUT,76.7,558
+Dakhla-Oued Ed-Dahab,Ecole_Ingenieurs,88.49,139
+Dakhla-Oued Ed-Dahab,Ecole_Privee,78.08,616
+Dakhla-Oued Ed-Dahab,Etranger,80.65,62
+Dakhla-Oued Ed-Dahab,FST,59.72,144
+Dakhla-Oued Ed-Dahab,Fac_Droit,42.43,403
+Dakhla-Oued Ed-Dahab,Fac_Eco_Gestion,44.76,496
+Dakhla-Oued Ed-Dahab,Fac_Lettres,54.03,583
+Dakhla-Oued Ed-Dahab,Fac_Sciences,40.5,1437
+Dakhla-Oued Ed-Dahab,ISPITS_Sante,94.25,87
+Dakhla-Oued Ed-Dahab,Medecine_Dentaire,100.0,21
+Dakhla-Oued Ed-Dahab,Medecine_Pharmacie,82.46,57
+Draa-Tafilalet,Agro_Veterinaire,79.28,111
+Draa-Tafilalet,BTS_Formation_Prof,75.07,2788
+Draa-Tafilalet,CPGE,73.62,872
+Draa-Tafilalet,ENCG,83.74,535
+Draa-Tafilalet,ENS_CRMEF,87.07,642
+Draa-Tafilalet,EST_DUT,71.52,4042
+Draa-Tafilalet,Ecole_Ingenieurs,79.82,887
+Draa-Tafilalet,Ecole_Privee,74.22,4205
+Draa-Tafilalet,Etranger,64.04,317
+Draa-Tafilalet,FST,55.48,858
+Draa-Tafilalet,Fac_Droit,36.5,3249
+Draa-Tafilalet,Fac_Eco_Gestion,38.8,4167
+Draa-Tafilalet,Fac_Lettres,48.07,4618
+Draa-Tafilalet,Fac_Sciences,37.82,10424
+Draa-Tafilalet,ISPITS_Sante,84.29,732
+Draa-Tafilalet,Medecine_Dentaire,88.52,122
+Draa-Tafilalet,Medecine_Pharmacie,90.29,278
+Fes-Meknes,Agro_Veterinaire,81.35,429
+Fes-Meknes,BTS_Formation_Prof,77.62,8021
+Fes-Meknes,CPGE,79.22,3306
+Fes-Meknes,ENCG,87.67,2012
+Fes-Meknes,ENS_CRMEF,89.01,1910
+Fes-Meknes,EST_DUT,74.66,12151
+Fes-Meknes,Ecole_Ingenieurs,84.04,3252
+Fes-Meknes,Ecole_Privee,77.38,14375
+Fes-Meknes,Etranger,69.32,1330
+Fes-Meknes,FST,60.48,2882
+Fes-Meknes,Fac_Droit,40.48,9110
+Fes-Meknes,Fac_Eco_Gestion,42.08,11599
+Fes-Meknes,Fac_Lettres,51.05,12618
+Fes-Meknes,Fac_Sciences,42.09,31350
+Fes-Meknes,ISPITS_Sante,86.96,2178
+Fes-Meknes,Medecine_Dentaire,84.92,484
+Fes-Meknes,Medecine_Pharmacie,86.04,1246
+Guelmim-Oued Noun,Agro_Veterinaire,82.14,56
+Guelmim-Oued Noun,BTS_Formation_Prof,77.58,1405
+Guelmim-Oued Noun,CPGE,75.76,491
+Guelmim-Oued Noun,ENCG,88.33,317
+Guelmim-Oued Noun,ENS_CRMEF,91.17,283
+Guelmim-Oued Noun,EST_DUT,74.11,1997
+Guelmim-Oued Noun,Ecole_Ingenieurs,83.81,556
+Guelmim-Oued Noun,Ecole_Privee,76.98,2146
+Guelmim-Oued Noun,Etranger,62.36,178
+Guelmim-Oued Noun,FST,59.49,474
+Guelmim-Oued Noun,Fac_Droit,38.58,1436
+Guelmim-Oued Noun,Fac_Eco_Gestion,41.64,1955
+Guelmim-Oued Noun,Fac_Lettres,50.42,2118
+Guelmim-Oued Noun,Fac_Sciences,41.23,5231
+Guelmim-Oued Noun,ISPITS_Sante,85.94,320
+Guelmim-Oued Noun,Medecine_Dentaire,80.82,73
+Guelmim-Oued Noun,Medecine_Pharmacie,80.0,170
+Laayoune-Sakia El Hamra,Agro_Veterinaire,82.09,67
+Laayoune-Sakia El Hamra,BTS_Formation_Prof,79.72,1159
+Laayoune-Sakia El Hamra,CPGE,80.17,474
+Laayoune-Sakia El Hamra,ENCG,91.97,299
+Laayoune-Sakia El Hamra,ENS_CRMEF,90.08,262
+Laayoune-Sakia El Hamra,EST_DUT,75.49,1624
+Laayoune-Sakia El Hamra,Ecole_Ingenieurs,83.92,429
+Laayoune-Sakia El Hamra,Ecole_Privee,77.82,1799
+Laayoune-Sakia El Hamra,Etranger,74.85,167
+Laayoune-Sakia El Hamra,FST,63.29,425
+Laayoune-Sakia El Hamra,Fac_Droit,41.25,1132
+Laayoune-Sakia El Hamra,Fac_Eco_Gestion,45.26,1560
+Laayoune-Sakia El Hamra,Fac_Lettres,52.48,1715
+Laayoune-Sakia El Hamra,Fac_Sciences,44.41,4236
+Laayoune-Sakia El Hamra,ISPITS_Sante,87.84,296
+Laayoune-Sakia El Hamra,Medecine_Dentaire,88.57,70
+Laayoune-Sakia El Hamra,Medecine_Pharmacie,93.48,184
+Marrakech-Safi,Agro_Veterinaire,83.12,397
+Marrakech-Safi,BTS_Formation_Prof,77.63,8466
+Marrakech-Safi,CPGE,78.08,3221
+Marrakech-Safi,ENCG,86.91,2047
+Marrakech-Safi,ENS_CRMEF,88.09,1957
+Marrakech-Safi,EST_DUT,74.01,12402
+Marrakech-Safi,Ecole_Ingenieurs,82.07,3307
+Marrakech-Safi,Ecole_Privee,76.69,14035
+Marrakech-Safi,Etranger,68.76,1271
+Marrakech-Safi,FST,60.15,2941
+Marrakech-Safi,Fac_Droit,38.52,9283
+Marrakech-Safi,Fac_Eco_Gestion,40.6,11925
+Marrakech-Safi,Fac_Lettres,51.39,13041
+Marrakech-Safi,Fac_Sciences,41.22,32172
+Marrakech-Safi,ISPITS_Sante,84.0,2281
+Marrakech-Safi,Medecine_Dentaire,85.24,508
+Marrakech-Safi,Medecine_Pharmacie,83.31,1240
+Oriental,Agro_Veterinaire,83.48,230
+Oriental,BTS_Formation_Prof,78.04,4641
+Oriental,CPGE,78.03,1757
+Oriental,ENCG,85.95,1089
+Oriental,ENS_CRMEF,88.08,1074
+Oriental,EST_DUT,74.34,6897
+Oriental,Ecole_Ingenieurs,83.61,1727
+Oriental,Ecole_Privee,77.41,8030
+Oriental,Etranger,71.24,751
+Oriental,FST,63.19,1630
+Oriental,Fac_Droit,38.87,5380
+Oriental,Fac_Eco_Gestion,41.31,6861
+Oriental,Fac_Lettres,50.49,7499
+Oriental,Fac_Sciences,41.92,18322
+Oriental,ISPITS_Sante,85.84,1229
+Oriental,Medecine_Dentaire,84.34,281
+Oriental,Medecine_Pharmacie,85.42,631
+Rabat-Sale-Kenitra,Agro_Veterinaire,82.56,602
+Rabat-Sale-Kenitra,BTS_Formation_Prof,78.78,8811
+Rabat-Sale-Kenitra,CPGE,80.77,4494
+Rabat-Sale-Kenitra,ENCG,88.96,2627
+Rabat-Sale-Kenitra,ENS_CRMEF,90.13,2076
+Rabat-Sale-Kenitra,EST_DUT,76.32,13972
+Rabat-Sale-Kenitra,Ecole_Ingenieurs,84.74,4536
+Rabat-Sale-Kenitra,Ecole_Privee,79.03,16678
+Rabat-Sale-Kenitra,Etranger,73.74,1744
+Rabat-Sale-Kenitra,FST,65.01,3541
+Rabat-Sale-Kenitra,Fac_Droit,42.89,9620
+Rabat-Sale-Kenitra,Fac_Eco_Gestion,44.74,12446
+Rabat-Sale-Kenitra,Fac_Lettres,52.58,12842
+Rabat-Sale-Kenitra,Fac_Sciences,44.61,35504
+Rabat-Sale-Kenitra,ISPITS_Sante,86.84,2560
+Rabat-Sale-Kenitra,Medecine_Dentaire,90.6,755
+Rabat-Sale-Kenitra,Medecine_Pharmacie,88.12,1886
+Souss-Massa,Agro_Veterinaire,80.38,316
+Souss-Massa,BTS_Formation_Prof,76.99,5842
+Souss-Massa,CPGE,78.92,2343
+Souss-Massa,ENCG,87.75,1486
+Souss-Massa,ENS_CRMEF,87.8,1312
+Souss-Massa,EST_DUT,74.45,8772
+Souss-Massa,Ecole_Ingenieurs,82.1,2452
+Souss-Massa,Ecole_Privee,77.19,9866
+Souss-Massa,Etranger,70.86,937
+Souss-Massa,FST,62.52,2185
+Souss-Massa,Fac_Droit,40.06,6380
+Souss-Massa,Fac_Eco_Gestion,41.45,8210
+Souss-Massa,Fac_Lettres,51.11,8976
+Souss-Massa,Fac_Sciences,42.1,22782
+Souss-Massa,ISPITS_Sante,84.36,1592
+Souss-Massa,Medecine_Dentaire,84.12,403
+Souss-Massa,Medecine_Pharmacie,87.74,897
+Tanger-Tetouan-Al Hoceima,Agro_Veterinaire,77.9,353
+Tanger-Tetouan-Al Hoceima,BTS_Formation_Prof,79.18,7248
+Tanger-Tetouan-Al Hoceima,CPGE,78.78,2973
+Tanger-Tetouan-Al Hoceima,ENCG,87.13,1771
+Tanger-Tetouan-Al Hoceima,ENS_CRMEF,89.58,1632
+Tanger-Tetouan-Al Hoceima,EST_DUT,74.7,10864
+Tanger-Tetouan-Al Hoceima,Ecole_Ingenieurs,82.81,2897
+Tanger-Tetouan-Al Hoceima,Ecole_Privee,77.17,12579
+Tanger-Tetouan-Al Hoceima,Etranger,71.85,1176
+Tanger-Tetouan-Al Hoceima,FST,63.11,2608
+Tanger-Tetouan-Al Hoceima,Fac_Droit,40.46,8181
+Tanger-Tetouan-Al Hoceima,Fac_Eco_Gestion,42.65,10283
+Tanger-Tetouan-Al Hoceima,Fac_Lettres,52.35,11119
+Tanger-Tetouan-Al Hoceima,Fac_Sciences,42.01,27909
+Tanger-Tetouan-Al Hoceima,ISPITS_Sante,86.57,1913
+Tanger-Tetouan-Al Hoceima,Medecine_Dentaire,86.87,457
+Tanger-Tetouan-Al Hoceima,Medecine_Pharmacie,86.81,1137

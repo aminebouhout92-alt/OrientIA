@@ -1,0 +1,210 @@
+﻿serie_bac,filiere_inscrit,nombre_etudiants,nombre_reussites,taux_reussite,moyenne_moyenne,eligible_recommendation,fiabilite
+Arts appliques,BTS_Formation_Prof,232,194,83.62068965517241,11.928405172413793,True,Moyenne
+Arts appliques,CPGE,1,1,100.0,14.59,False,Insuffisante
+Arts appliques,ENCG,25,24,96.0,14.2332,False,Insuffisante
+Arts appliques,ENS_CRMEF,261,228,87.35632183908046,12.591954022988507,True,Moyenne
+Arts appliques,EST_DUT,80,66,82.5,12.323,False,Insuffisante
+Arts appliques,Ecole_Privee,279,231,82.79569892473118,12.079175627240144,True,Moyenne
+Arts appliques,Etranger,31,24,77.41935483870968,13.581290322580644,False,Insuffisante
+Arts appliques,FST,1,0,0.0,12.2,False,Insuffisante
+Arts appliques,Fac_Droit,1124,491,43.68327402135231,11.791654804270463,True,Elevee
+Arts appliques,Fac_Eco_Gestion,466,212,45.493562231759654,11.739957081545064,True,Moyenne
+Arts appliques,Fac_Lettres,2979,1629,54.68277945619335,11.652245720040282,True,Elevee
+Arts appliques,Fac_Sciences,6,4,66.66666666666666,11.526666666666666,False,Insuffisante
+Arts appliques,ISPITS_Sante,35,30,85.71428571428571,12.61142857142857,False,Insuffisante
+Arts appliques,Medecine_Dentaire,1,0,0.0,14.42,False,Insuffisante
+Lettres,Agro_Veterinaire,5,2,40.0,13.36,False,Insuffisante
+Lettres,BTS_Formation_Prof,4086,3284,80.37200195790504,11.809481155163974,True,Elevee
+Lettres,CPGE,11,10,90.9090909090909,14.256363636363636,False,Insuffisante
+Lettres,ENCG,334,288,86.22754491017965,13.429580838323352,True,Moyenne
+Lettres,ENS_CRMEF,3737,3341,89.40326465078941,12.435426812951565,True,Elevee
+Lettres,EST_DUT,1091,858,78.64344637946837,12.284307974335473,True,Elevee
+Lettres,Ecole_Ingenieurs,8,8,100.0,13.525,False,Insuffisante
+Lettres,Ecole_Privee,3838,3063,79.80719124544034,11.890411672746222,True,Elevee
+Lettres,Etranger,498,361,72.48995983935743,12.999738955823293,True,Moyenne
+Lettres,FST,9,4,44.44444444444444,12.465555555555556,False,Insuffisante
+Lettres,Fac_Droit,17178,7153,41.64047036907672,11.623633717545697,True,Elevee
+Lettres,Fac_Eco_Gestion,7740,3314,42.81653746770026,11.638197674418604,True,Elevee
+Lettres,Fac_Lettres,49118,25660,52.241540779347694,11.554214340974795,True,Elevee
+Lettres,Fac_Sciences,32,16,50.0,11.625625,False,Insuffisante
+Lettres,ISPITS_Sante,388,333,85.82474226804123,12.521056701030927,True,Moyenne
+Lettres,Medecine_Dentaire,3,3,100.0,15.346666666666666,False,Insuffisante
+Lettres,Medecine_Pharmacie,3,3,100.0,14.723333333333334,False,Insuffisante
+Sciences agronomiques,Agro_Veterinaire,293,243,82.93515358361775,14.207337883959044,True,Moyenne
+Sciences agronomiques,BTS_Formation_Prof,1985,1562,78.69017632241814,11.713838790931991,True,Elevee
+Sciences agronomiques,CPGE,35,30,85.71428571428571,13.768,False,Insuffisante
+Sciences agronomiques,ENCG,84,67,79.76190476190477,13.325,False,Insuffisante
+Sciences agronomiques,ENS_CRMEF,163,142,87.11656441717791,12.253251533742331,True,Limitee
+Sciences agronomiques,EST_DUT,1309,960,73.33842627960276,11.931153552330022,True,Elevee
+Sciences agronomiques,Ecole_Ingenieurs,66,52,78.78787878787878,13.853636363636364,False,Insuffisante
+Sciences agronomiques,Ecole_Privee,1162,873,75.12908777969018,11.746359724612738,True,Elevee
+Sciences agronomiques,Etranger,89,64,71.91011235955057,12.85370786516854,False,Insuffisante
+Sciences agronomiques,FST,414,265,64.00966183574879,12.80536231884058,True,Moyenne
+Sciences agronomiques,Fac_Droit,323,132,40.86687306501548,11.770712074303406,True,Moyenne
+Sciences agronomiques,Fac_Eco_Gestion,602,246,40.863787375415285,11.686461794019934,True,Elevee
+Sciences agronomiques,Fac_Lettres,88,45,51.13636363636363,11.587727272727273,False,Insuffisante
+Sciences agronomiques,Fac_Sciences,4213,1642,38.97460242107761,11.624920484215524,True,Elevee
+Sciences agronomiques,ISPITS_Sante,238,211,88.65546218487394,12.3259243697479,True,Moyenne
+Sciences agronomiques,Medecine_Dentaire,34,29,85.29411764705883,14.380588235294118,False,Insuffisante
+Sciences agronomiques,Medecine_Pharmacie,67,54,80.59701492537313,14.867910447761194,False,Insuffisante
+Sciences de gestion comptable,Agro_Veterinaire,1,1,100.0,15.22,False,Insuffisante
+Sciences de gestion comptable,BTS_Formation_Prof,7007,5575,79.56329384900813,11.847362637362638,True,Elevee
+Sciences de gestion comptable,CPGE,119,90,75.63025210084034,14.056722689075631,True,Limitee
+Sciences de gestion comptable,ENCG,3263,2855,87.49616916947595,13.724195525589948,True,Elevee
+Sciences de gestion comptable,ENS_CRMEF,695,618,88.92086330935251,12.562474820143885,True,Elevee
+Sciences de gestion comptable,EST_DUT,3906,3001,76.8305171530978,12.20699948796723,True,Elevee
+Sciences de gestion comptable,Ecole_Ingenieurs,9,7,77.77777777777779,13.915555555555555,False,Insuffisante
+Sciences de gestion comptable,Ecole_Privee,5546,4420,79.69707897583844,11.916868012982329,True,Elevee
+Sciences de gestion comptable,Etranger,300,207,69.0,13.080066666666667,True,Moyenne
+Sciences de gestion comptable,FST,6,6,100.0,13.366666666666667,False,Insuffisante
+Sciences de gestion comptable,Fac_Droit,7988,3233,40.47320981472208,11.666367050575865,True,Elevee
+Sciences de gestion comptable,Fac_Eco_Gestion,27796,11741,42.239890631745574,11.671868973953087,True,Elevee
+Sciences de gestion comptable,Fac_Lettres,871,467,53.61653272101034,11.645763490241102,True,Elevee
+Sciences de gestion comptable,Fac_Sciences,390,175,44.871794871794876,11.697051282051284,True,Moyenne
+Sciences de gestion comptable,ISPITS_Sante,11,10,90.9090909090909,12.73,False,Insuffisante
+Sciences de gestion comptable,Medecine_Dentaire,4,4,100.0,15.27,False,Insuffisante
+Sciences de gestion comptable,Medecine_Pharmacie,5,4,80.0,15.680000000000001,False,Insuffisante
+Sciences de la charia,Agro_Veterinaire,1,0,0.0,13.86,False,Insuffisante
+Sciences de la charia,BTS_Formation_Prof,901,705,78.24639289678136,11.755227524972252,True,Elevee
+Sciences de la charia,CPGE,3,2,66.66666666666666,12.43,False,Insuffisante
+Sciences de la charia,ENCG,54,45,83.33333333333334,13.47962962962963,False,Insuffisante
+Sciences de la charia,ENS_CRMEF,741,657,88.66396761133603,12.447395411605939,True,Elevee
+Sciences de la charia,EST_DUT,210,160,76.19047619047619,12.14752380952381,True,Moyenne
+Sciences de la charia,Ecole_Ingenieurs,1,0,0.0,12.32,False,Insuffisante
+Sciences de la charia,Ecole_Privee,777,611,78.63577863577864,11.799832689832689,True,Elevee
+Sciences de la charia,Etranger,109,67,61.46788990825688,12.898715596330275,True,Limitee
+Sciences de la charia,FST,2,2,100.0,11.11,False,Insuffisante
+Sciences de la charia,Fac_Droit,3656,1506,41.1925601750547,11.573142778993436,True,Elevee
+Sciences de la charia,Fac_Eco_Gestion,1682,710,42.21165279429251,11.56910820451843,True,Elevee
+Sciences de la charia,Fac_Lettres,10430,5326,51.06423777564717,11.520761265580058,True,Elevee
+Sciences de la charia,Fac_Sciences,5,1,20.0,11.931999999999999,False,Insuffisante
+Sciences de la charia,ISPITS_Sante,69,64,92.7536231884058,12.519275362318842,False,Insuffisante
+Sciences de la charia,Medecine_Pharmacie,1,1,100.0,16.76,False,Insuffisante
+Sciences de la vie et de la terre,Agro_Veterinaire,2349,1935,82.37547892720306,14.48515964240102,True,Elevee
+Sciences de la vie et de la terre,BTS_Formation_Prof,21466,16872,78.59871424578402,12.018892201621169,True,Elevee
+Sciences de la vie et de la terre,CPGE,3394,2648,78.02003535651149,14.216048909840895,True,Elevee
+Sciences de la vie et de la terre,ENCG,2290,2008,87.68558951965065,13.723384279475983,True,Elevee
+Sciences de la vie et de la terre,ENS_CRMEF,4560,4049,88.79385964912281,12.51871052631579,True,Elevee
+Sciences de la vie et de la terre,EST_DUT,24284,18306,75.38296820952067,12.262285455443914,True,Elevee
+Sciences de la vie et de la terre,Ecole_Ingenieurs,3083,2564,83.16574764839442,14.028037625689265,True,Elevee
+Sciences de la vie et de la terre,Ecole_Privee,38808,30231,77.89888682745826,12.155235003092146,True,Elevee
+Sciences de la vie et de la terre,Etranger,3231,2323,71.89724543484989,13.153246672856701,True,Elevee
+Sciences de la vie et de la terre,FST,10564,6581,62.296478606588416,13.052052252934494,True,Elevee
+Sciences de la vie et de la terre,Fac_Droit,12900,5198,40.29457364341085,11.892999224806202,True,Elevee
+Sciences de la vie et de la terre,Fac_Eco_Gestion,12805,5583,43.60015618898868,11.925922686450605,True,Elevee
+Sciences de la vie et de la terre,Fac_Lettres,1900,971,51.10526315789473,11.875173684210527,True,Elevee
+Sciences de la vie et de la terre,Fac_Sciences,128120,55048,42.96596940368404,11.902041679675305,True,Elevee
+Sciences de la vie et de la terre,ISPITS_Sante,14236,12276,86.23208766507446,12.645287299803316,True,Elevee
+Sciences de la vie et de la terre,Medecine_Dentaire,2527,2194,86.82231895528294,14.922358527898695,True,Elevee
+Sciences de la vie et de la terre,Medecine_Pharmacie,6202,5374,86.64946791357626,15.434688810061271,True,Elevee
+Sciences economiques,Agro_Veterinaire,21,17,80.95238095238095,14.35190476190476,False,Insuffisante
+Sciences economiques,BTS_Formation_Prof,5403,4212,77.95669072737368,11.862198778456413,True,Elevee
+Sciences economiques,CPGE,238,179,75.21008403361344,14.141428571428571,True,Moyenne
+Sciences economiques,ENCG,5262,4642,88.21740782972253,13.753620296465224,True,Elevee
+Sciences economiques,ENS_CRMEF,753,689,91.50066401062416,12.540026560424966,True,Elevee
+Sciences economiques,EST_DUT,3413,2637,77.26340462935833,12.308666861998242,True,Elevee
+Sciences economiques,Ecole_Ingenieurs,69,57,82.6086956521739,14.092898550724637,False,Insuffisante
+Sciences economiques,Ecole_Privee,6377,5036,78.97130312058962,11.948620040771523,True,Elevee
+Sciences economiques,Etranger,444,318,71.62162162162163,13.123626126126126,True,Moyenne
+Sciences economiques,FST,78,54,69.23076923076923,13.382820512820512,False,Insuffisante
+Sciences economiques,Fac_Droit,12671,5103,40.27306447794176,11.733875779338648,True,Elevee
+Sciences economiques,Fac_Eco_Gestion,31519,13568,43.04705098512009,11.713014055014435,True,Elevee
+Sciences economiques,Fac_Lettres,879,422,48.009101251422074,11.643390216154723,True,Elevee
+Sciences economiques,Fac_Sciences,887,375,42.27733934611049,11.782266065388953,True,Elevee
+Sciences economiques,ISPITS_Sante,131,111,84.7328244274809,12.482213740458016,True,Limitee
+Sciences economiques,Medecine_Dentaire,4,4,100.0,14.205,False,Insuffisante
+Sciences economiques,Medecine_Pharmacie,2,1,50.0,14.510000000000002,False,Insuffisante
+Sciences et technologies electriques,BTS_Formation_Prof,4163,3184,76.48330530867163,11.556295940427576,True,Elevee
+Sciences et technologies electriques,CPGE,108,80,74.07407407407408,13.889166666666666,True,Limitee
+Sciences et technologies electriques,ENCG,2,2,100.0,14.625,False,Insuffisante
+Sciences et technologies electriques,ENS_CRMEF,56,50,89.28571428571429,12.208214285714286,False,Insuffisante
+Sciences et technologies electriques,EST_DUT,3859,2794,72.40217672972273,11.814384555584349,True,Elevee
+Sciences et technologies electriques,Ecole_Ingenieurs,222,174,78.37837837837837,13.6690990990991,True,Moyenne
+Sciences et technologies electriques,Ecole_Privee,1223,907,74.16189697465249,11.58636958299264,True,Elevee
+Sciences et technologies electriques,Etranger,87,59,67.81609195402298,12.584827586206897,False,Insuffisante
+Sciences et technologies electriques,FST,214,128,59.813084112149525,12.903691588785046,True,Moyenne
+Sciences et technologies electriques,Fac_Droit,228,86,37.719298245614034,11.647675438596492,True,Moyenne
+Sciences et technologies electriques,Fac_Eco_Gestion,655,264,40.30534351145038,11.44787786259542,True,Elevee
+Sciences et technologies electriques,Fac_Lettres,114,46,40.35087719298245,11.629561403508772,True,Limitee
+Sciences et technologies electriques,Fac_Sciences,935,337,36.0427807486631,11.419422459893047,True,Elevee
+Sciences et technologies electriques,ISPITS_Sante,2,1,50.0,13.129999999999999,False,Insuffisante
+Sciences et technologies mecaniques,BTS_Formation_Prof,2872,2171,75.59192200557104,11.490480501392758,True,Elevee
+Sciences et technologies mecaniques,CPGE,52,37,71.15384615384616,14.150192307692306,False,Insuffisante
+Sciences et technologies mecaniques,ENS_CRMEF,42,39,92.85714285714286,12.174523809523809,False,Insuffisante
+Sciences et technologies mecaniques,EST_DUT,2645,1895,71.64461247637051,11.77889224952741,True,Elevee
+Sciences et technologies mecaniques,Ecole_Ingenieurs,130,99,76.15384615384615,13.604153846153846,True,Limitee
+Sciences et technologies mecaniques,Ecole_Privee,819,590,72.03907203907204,11.537570207570209,True,Elevee
+Sciences et technologies mecaniques,Etranger,56,27,48.214285714285715,12.180535714285714,False,Insuffisante
+Sciences et technologies mecaniques,FST,139,79,56.83453237410072,12.921438848920863,True,Limitee
+Sciences et technologies mecaniques,Fac_Droit,166,58,34.93975903614458,11.3805421686747,True,Limitee
+Sciences et technologies mecaniques,Fac_Eco_Gestion,477,164,34.38155136268344,11.345513626834382,True,Moyenne
+Sciences et technologies mecaniques,Fac_Lettres,74,36,48.64864864864865,11.43581081081081,False,Insuffisante
+Sciences et technologies mecaniques,Fac_Sciences,595,239,40.168067226890756,11.347680672268908,True,Elevee
+Sciences et technologies mecaniques,Medecine_Pharmacie,1,1,100.0,15.93,False,Insuffisante
+Sciences humaines,Agro_Veterinaire,3,3,100.0,13.986666666666666,False,Insuffisante
+Sciences humaines,BTS_Formation_Prof,2941,2294,78.00068004080245,11.706582794967698,True,Elevee
+Sciences humaines,CPGE,2,2,100.0,14.185,False,Insuffisante
+Sciences humaines,ENCG,197,179,90.86294416243655,13.661675126903553,True,Limitee
+Sciences humaines,ENS_CRMEF,2558,2267,88.62392494136043,12.343307271305708,True,Elevee
+Sciences humaines,EST_DUT,758,594,78.3641160949868,12.318548812664906,True,Elevee
+Sciences humaines,Ecole_Ingenieurs,1,1,100.0,14.11,False,Insuffisante
+Sciences humaines,Ecole_Privee,2767,2212,79.94217564148897,11.833277918323093,True,Elevee
+Sciences humaines,Etranger,321,212,66.04361370716511,12.9203738317757,True,Moyenne
+Sciences humaines,FST,8,4,50.0,12.661249999999999,False,Insuffisante
+Sciences humaines,Fac_Droit,12363,5066,40.97710911591037,11.549940143977999,True,Elevee
+Sciences humaines,Fac_Eco_Gestion,5533,2296,41.496475691306706,11.563840592806796,True,Elevee
+Sciences humaines,Fac_Lettres,35204,18108,51.437336666287926,11.508609533007613,True,Elevee
+Sciences humaines,Fac_Sciences,18,6,33.33333333333333,11.455555555555556,False,Insuffisante
+Sciences humaines,ISPITS_Sante,240,209,87.08333333333333,12.428500000000001,True,Moyenne
+Sciences humaines,Medecine_Dentaire,1,0,0.0,16.44,False,Insuffisante
+Sciences mathematiques A,Agro_Veterinaire,217,184,84.7926267281106,15.099124423963135,True,Moyenne
+Sciences mathematiques A,BTS_Formation_Prof,2393,1853,77.43418303384873,12.242992060175512,True,Elevee
+Sciences mathematiques A,CPGE,10275,8334,81.10948905109488,14.734954744525547,True,Elevee
+Sciences mathematiques A,ENCG,1643,1467,89.28788800973828,14.212325015216067,True,Elevee
+Sciences mathematiques A,ENS_CRMEF,350,306,87.42857142857143,12.846542857142857,True,Moyenne
+Sciences mathematiques A,EST_DUT,14240,10824,76.01123595505618,12.424283005617978,True,Elevee
+Sciences mathematiques A,Ecole_Ingenieurs,9068,7679,84.68239964711071,14.533151742390825,True,Elevee
+Sciences mathematiques A,Ecole_Privee,18273,14258,78.02769112898812,12.401879822689214,True,Elevee
+Sciences mathematiques A,Etranger,2616,1930,73.77675840978594,13.54784403669725,True,Elevee
+Sciences mathematiques A,FST,3408,2227,65.34624413145539,13.440272887323943,True,Elevee
+Sciences mathematiques A,Fac_Droit,832,337,40.50480769230769,12.124639423076925,True,Elevee
+Sciences mathematiques A,Fac_Eco_Gestion,1335,585,43.82022471910113,12.162898876404494,True,Elevee
+Sciences mathematiques A,Fac_Lettres,284,156,54.929577464788736,12.07411971830986,True,Moyenne
+Sciences mathematiques A,Fac_Sciences,32634,14472,44.346387203530064,12.16934209719924,True,Elevee
+Sciences mathematiques A,ISPITS_Sante,215,193,89.76744186046511,13.166046511627906,True,Moyenne
+Sciences mathematiques A,Medecine_Dentaire,586,512,87.37201365187714,15.572849829351536,True,Elevee
+Sciences mathematiques A,Medecine_Pharmacie,1706,1502,88.042203985932,15.95753223915592,True,Elevee
+Sciences mathematiques B,Agro_Veterinaire,91,77,84.61538461538461,14.801428571428572,False,Insuffisante
+Sciences mathematiques B,BTS_Formation_Prof,1074,835,77.74674115456239,12.086918063314712,True,Elevee
+Sciences mathematiques B,CPGE,3892,3103,79.72764645426516,14.515028263103803,True,Elevee
+Sciences mathematiques B,ENCG,648,561,86.57407407407408,14.058040123456792,True,Elevee
+Sciences mathematiques B,ENS_CRMEF,116,105,90.51724137931035,12.620172413793103,True,Limitee
+Sciences mathematiques B,EST_DUT,6454,4826,74.7753331267431,12.26335915711187,True,Elevee
+Sciences mathematiques B,Ecole_Ingenieurs,3421,2884,84.30283542823736,14.370175387313651,True,Elevee
+Sciences mathematiques B,Ecole_Privee,8124,6241,76.82176267848351,12.24838503200394,True,Elevee
+Sciences mathematiques B,Etranger,1032,759,73.54651162790698,13.310445736434108,True,Elevee
+Sciences mathematiques B,FST,1383,886,64.06362979031091,13.174851771511207,True,Elevee
+Sciences mathematiques B,Fac_Droit,375,155,41.333333333333336,12.04464,True,Moyenne
+Sciences mathematiques B,Fac_Eco_Gestion,638,275,43.103448275862064,12.027774294670847,True,Elevee
+Sciences mathematiques B,Fac_Lettres,131,72,54.961832061068705,12.324122137404581,True,Limitee
+Sciences mathematiques B,Fac_Sciences,15222,6428,42.22835369859414,12.019647221127316,True,Elevee
+Sciences mathematiques B,ISPITS_Sante,105,92,87.61904761904762,12.775619047619049,True,Limitee
+Sciences mathematiques B,Medecine_Dentaire,228,202,88.59649122807018,15.482675438596493,True,Moyenne
+Sciences mathematiques B,Medecine_Pharmacie,588,532,90.47619047619048,15.874965986394557,True,Elevee
+Sciences physiques,Agro_Veterinaire,820,680,82.92682926829268,14.552634146341463,True,Elevee
+Sciences physiques,BTS_Formation_Prof,13289,10339,77.80118895326962,12.003626307472345,True,Elevee
+Sciences physiques,CPGE,11280,8875,78.6790780141844,14.335558510638299,True,Elevee
+Sciences physiques,ENCG,3935,3459,87.90343074968234,13.84477255400254,True,Elevee
+Sciences physiques,ENS_CRMEF,1557,1388,89.14579319203597,12.528015414258189,True,Elevee
+Sciences physiques,EST_DUT,41053,30607,74.55484373858184,12.210352227608215,True,Elevee
+Sciences physiques,Ecole_Ingenieurs,13451,11164,82.99754665080663,14.12392610214854,True,Elevee
+Sciences physiques,Ecole_Privee,32403,25109,77.48973860445021,12.14648304169367,True,Elevee
+Sciences physiques,Etranger,2962,2139,72.21471978392978,13.214429439567859,True,Elevee
+Sciences physiques,FST,9163,5767,62.937902433700756,13.101546436756522,True,Elevee
+Sciences physiques,Fac_Droit,5168,2107,40.77012383900929,11.88562306501548,True,Elevee
+Sciences physiques,Fac_Eco_Gestion,5093,2155,42.31297859807579,11.905309247987434,True,Elevee
+Sciences physiques,Fac_Lettres,1052,539,51.235741444866925,11.833650190114069,True,Elevee
+Sciences physiques,Fac_Sciences,82719,34818,42.091901497842095,11.904506945200016,True,Elevee
+Sciences physiques,ISPITS_Sante,2937,2511,85.49540347293157,12.628784473953013,True,Elevee
+Sciences physiques,Medecine_Dentaire,1366,1205,88.21376281112738,15.15385065885798,True,Elevee
+Sciences physiques,Medecine_Pharmacie,3110,2689,86.46302250803859,15.594935691318328,True,Elevee

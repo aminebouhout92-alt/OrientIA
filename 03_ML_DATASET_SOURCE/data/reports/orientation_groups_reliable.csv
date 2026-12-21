@@ -1,0 +1,153 @@
+﻿serie_bac,filiere_inscrit,nombre_etudiants,nombre_reussites,moyenne_generale,taux_reussite,nombre_echecs,categorie_effectif
+Arts appliques,ENS_CRMEF,261,228,12.59,87.36,33,Effectif moyen
+Arts appliques,BTS_Formation_Prof,232,194,11.93,83.62,38,Effectif moyen
+Arts appliques,Ecole_Privee,279,231,12.08,82.8,48,Effectif moyen
+Arts appliques,Fac_Lettres,2979,1629,11.65,54.68,1350,Effectif eleve
+Arts appliques,Fac_Eco_Gestion,466,212,11.74,45.49,254,Effectif moyen
+Arts appliques,Fac_Droit,1124,491,11.79,43.68,633,Effectif eleve
+Lettres,ENS_CRMEF,3737,3341,12.44,89.4,396,Effectif eleve
+Lettres,ENCG,334,288,13.43,86.23,46,Effectif moyen
+Lettres,ISPITS_Sante,388,333,12.52,85.82,55,Effectif moyen
+Lettres,BTS_Formation_Prof,4086,3284,11.81,80.37,802,Effectif eleve
+Lettres,Ecole_Privee,3838,3063,11.89,79.81,775,Effectif eleve
+Lettres,EST_DUT,1091,858,12.28,78.64,233,Effectif eleve
+Lettres,Etranger,498,361,13.0,72.49,137,Effectif moyen
+Lettres,Fac_Lettres,49118,25660,11.55,52.24,23458,Effectif eleve
+Lettres,Fac_Eco_Gestion,7740,3314,11.64,42.82,4426,Effectif eleve
+Lettres,Fac_Droit,17178,7153,11.62,41.64,10025,Effectif eleve
+Sciences agronomiques,ISPITS_Sante,238,211,12.33,88.66,27,Effectif moyen
+Sciences agronomiques,ENS_CRMEF,163,142,12.25,87.12,21,Effectif moyen
+Sciences agronomiques,Agro_Veterinaire,293,243,14.21,82.94,50,Effectif moyen
+Sciences agronomiques,BTS_Formation_Prof,1985,1562,11.71,78.69,423,Effectif eleve
+Sciences agronomiques,Ecole_Privee,1162,873,11.75,75.13,289,Effectif eleve
+Sciences agronomiques,EST_DUT,1309,960,11.93,73.34,349,Effectif eleve
+Sciences agronomiques,FST,414,265,12.81,64.01,149,Effectif moyen
+Sciences agronomiques,Fac_Droit,323,132,11.77,40.87,191,Effectif moyen
+Sciences agronomiques,Fac_Eco_Gestion,602,246,11.69,40.86,356,Effectif eleve
+Sciences agronomiques,Fac_Sciences,4213,1642,11.62,38.97,2571,Effectif eleve
+Sciences de gestion comptable,ENS_CRMEF,695,618,12.56,88.92,77,Effectif eleve
+Sciences de gestion comptable,ENCG,3263,2855,13.72,87.5,408,Effectif eleve
+Sciences de gestion comptable,Ecole_Privee,5546,4420,11.92,79.7,1126,Effectif eleve
+Sciences de gestion comptable,BTS_Formation_Prof,7007,5575,11.85,79.56,1432,Effectif eleve
+Sciences de gestion comptable,EST_DUT,3906,3001,12.21,76.83,905,Effectif eleve
+Sciences de gestion comptable,CPGE,119,90,14.06,75.63,29,Effectif moyen
+Sciences de gestion comptable,Etranger,300,207,13.08,69.0,93,Effectif moyen
+Sciences de gestion comptable,Fac_Lettres,871,467,11.65,53.62,404,Effectif eleve
+Sciences de gestion comptable,Fac_Sciences,390,175,11.7,44.87,215,Effectif moyen
+Sciences de gestion comptable,Fac_Eco_Gestion,27796,11741,11.67,42.24,16055,Effectif eleve
+Sciences de gestion comptable,Fac_Droit,7988,3233,11.67,40.47,4755,Effectif eleve
+Sciences de la charia,ENS_CRMEF,741,657,12.45,88.66,84,Effectif eleve
+Sciences de la charia,Ecole_Privee,777,611,11.8,78.64,166,Effectif eleve
+Sciences de la charia,BTS_Formation_Prof,901,705,11.76,78.25,196,Effectif eleve
+Sciences de la charia,EST_DUT,210,160,12.15,76.19,50,Effectif moyen
+Sciences de la charia,Etranger,109,67,12.9,61.47,42,Effectif moyen
+Sciences de la charia,Fac_Lettres,10430,5326,11.52,51.06,5104,Effectif eleve
+Sciences de la charia,Fac_Eco_Gestion,1682,710,11.57,42.21,972,Effectif eleve
+Sciences de la charia,Fac_Droit,3656,1506,11.57,41.19,2150,Effectif eleve
+Sciences de la vie et de la terre,ENS_CRMEF,4560,4049,12.52,88.79,511,Effectif eleve
+Sciences de la vie et de la terre,ENCG,2290,2008,13.72,87.69,282,Effectif eleve
+Sciences de la vie et de la terre,Medecine_Dentaire,2527,2194,14.92,86.82,333,Effectif eleve
+Sciences de la vie et de la terre,Medecine_Pharmacie,6202,5374,15.43,86.65,828,Effectif eleve
+Sciences de la vie et de la terre,ISPITS_Sante,14236,12276,12.65,86.23,1960,Effectif eleve
+Sciences de la vie et de la terre,Ecole_Ingenieurs,3083,2564,14.03,83.17,519,Effectif eleve
+Sciences de la vie et de la terre,Agro_Veterinaire,2349,1935,14.49,82.38,414,Effectif eleve
+Sciences de la vie et de la terre,BTS_Formation_Prof,21466,16872,12.02,78.6,4594,Effectif eleve
+Sciences de la vie et de la terre,CPGE,3394,2648,14.22,78.02,746,Effectif eleve
+Sciences de la vie et de la terre,Ecole_Privee,38808,30231,12.16,77.9,8577,Effectif eleve
+Sciences de la vie et de la terre,EST_DUT,24284,18306,12.26,75.38,5978,Effectif eleve
+Sciences de la vie et de la terre,Etranger,3231,2323,13.15,71.9,908,Effectif eleve
+Sciences de la vie et de la terre,FST,10564,6581,13.05,62.3,3983,Effectif eleve
+Sciences de la vie et de la terre,Fac_Lettres,1900,971,11.88,51.11,929,Effectif eleve
+Sciences de la vie et de la terre,Fac_Eco_Gestion,12805,5583,11.93,43.6,7222,Effectif eleve
+Sciences de la vie et de la terre,Fac_Sciences,128120,55048,11.9,42.97,73072,Effectif eleve
+Sciences de la vie et de la terre,Fac_Droit,12900,5198,11.89,40.29,7702,Effectif eleve
+Sciences economiques,ENS_CRMEF,753,689,12.54,91.5,64,Effectif eleve
+Sciences economiques,ENCG,5262,4642,13.75,88.22,620,Effectif eleve
+Sciences economiques,ISPITS_Sante,131,111,12.48,84.73,20,Effectif moyen
+Sciences economiques,Ecole_Privee,6377,5036,11.95,78.97,1341,Effectif eleve
+Sciences economiques,BTS_Formation_Prof,5403,4212,11.86,77.96,1191,Effectif eleve
+Sciences economiques,EST_DUT,3413,2637,12.31,77.26,776,Effectif eleve
+Sciences economiques,CPGE,238,179,14.14,75.21,59,Effectif moyen
+Sciences economiques,Etranger,444,318,13.12,71.62,126,Effectif moyen
+Sciences economiques,Fac_Lettres,879,422,11.64,48.01,457,Effectif eleve
+Sciences economiques,Fac_Eco_Gestion,31519,13568,11.71,43.05,17951,Effectif eleve
+Sciences economiques,Fac_Sciences,887,375,11.78,42.28,512,Effectif eleve
+Sciences economiques,Fac_Droit,12671,5103,11.73,40.27,7568,Effectif eleve
+Sciences et technologies electriques,Ecole_Ingenieurs,222,174,13.67,78.38,48,Effectif moyen
+Sciences et technologies electriques,BTS_Formation_Prof,4163,3184,11.56,76.48,979,Effectif eleve
+Sciences et technologies electriques,Ecole_Privee,1223,907,11.59,74.16,316,Effectif eleve
+Sciences et technologies electriques,CPGE,108,80,13.89,74.07,28,Effectif moyen
+Sciences et technologies electriques,EST_DUT,3859,2794,11.81,72.4,1065,Effectif eleve
+Sciences et technologies electriques,FST,214,128,12.9,59.81,86,Effectif moyen
+Sciences et technologies electriques,Fac_Lettres,114,46,11.63,40.35,68,Effectif moyen
+Sciences et technologies electriques,Fac_Eco_Gestion,655,264,11.45,40.31,391,Effectif eleve
+Sciences et technologies electriques,Fac_Droit,228,86,11.65,37.72,142,Effectif moyen
+Sciences et technologies electriques,Fac_Sciences,935,337,11.42,36.04,598,Effectif eleve
+Sciences et technologies mecaniques,Ecole_Ingenieurs,130,99,13.6,76.15,31,Effectif moyen
+Sciences et technologies mecaniques,BTS_Formation_Prof,2872,2171,11.49,75.59,701,Effectif eleve
+Sciences et technologies mecaniques,Ecole_Privee,819,590,11.54,72.04,229,Effectif eleve
+Sciences et technologies mecaniques,EST_DUT,2645,1895,11.78,71.64,750,Effectif eleve
+Sciences et technologies mecaniques,FST,139,79,12.92,56.83,60,Effectif moyen
+Sciences et technologies mecaniques,Fac_Sciences,595,239,11.35,40.17,356,Effectif eleve
+Sciences et technologies mecaniques,Fac_Droit,166,58,11.38,34.94,108,Effectif moyen
+Sciences et technologies mecaniques,Fac_Eco_Gestion,477,164,11.35,34.38,313,Effectif moyen
+Sciences humaines,ENCG,197,179,13.66,90.86,18,Effectif moyen
+Sciences humaines,ENS_CRMEF,2558,2267,12.34,88.62,291,Effectif eleve
+Sciences humaines,ISPITS_Sante,240,209,12.43,87.08,31,Effectif moyen
+Sciences humaines,Ecole_Privee,2767,2212,11.83,79.94,555,Effectif eleve
+Sciences humaines,EST_DUT,758,594,12.32,78.36,164,Effectif eleve
+Sciences humaines,BTS_Formation_Prof,2941,2294,11.71,78.0,647,Effectif eleve
+Sciences humaines,Etranger,321,212,12.92,66.04,109,Effectif moyen
+Sciences humaines,Fac_Lettres,35204,18108,11.51,51.44,17096,Effectif eleve
+Sciences humaines,Fac_Eco_Gestion,5533,2296,11.56,41.5,3237,Effectif eleve
+Sciences humaines,Fac_Droit,12363,5066,11.55,40.98,7297,Effectif eleve
+Sciences mathematiques A,ISPITS_Sante,215,193,13.17,89.77,22,Effectif moyen
+Sciences mathematiques A,ENCG,1643,1467,14.21,89.29,176,Effectif eleve
+Sciences mathematiques A,Medecine_Pharmacie,1706,1502,15.96,88.04,204,Effectif eleve
+Sciences mathematiques A,ENS_CRMEF,350,306,12.85,87.43,44,Effectif moyen
+Sciences mathematiques A,Medecine_Dentaire,586,512,15.57,87.37,74,Effectif eleve
+Sciences mathematiques A,Agro_Veterinaire,217,184,15.1,84.79,33,Effectif moyen
+Sciences mathematiques A,Ecole_Ingenieurs,9068,7679,14.53,84.68,1389,Effectif eleve
+Sciences mathematiques A,CPGE,10275,8334,14.73,81.11,1941,Effectif eleve
+Sciences mathematiques A,Ecole_Privee,18273,14258,12.4,78.03,4015,Effectif eleve
+Sciences mathematiques A,BTS_Formation_Prof,2393,1853,12.24,77.43,540,Effectif eleve
+Sciences mathematiques A,EST_DUT,14240,10824,12.42,76.01,3416,Effectif eleve
+Sciences mathematiques A,Etranger,2616,1930,13.55,73.78,686,Effectif eleve
+Sciences mathematiques A,FST,3408,2227,13.44,65.35,1181,Effectif eleve
+Sciences mathematiques A,Fac_Lettres,284,156,12.07,54.93,128,Effectif moyen
+Sciences mathematiques A,Fac_Sciences,32634,14472,12.17,44.35,18162,Effectif eleve
+Sciences mathematiques A,Fac_Eco_Gestion,1335,585,12.16,43.82,750,Effectif eleve
+Sciences mathematiques A,Fac_Droit,832,337,12.12,40.5,495,Effectif eleve
+Sciences mathematiques B,ENS_CRMEF,116,105,12.62,90.52,11,Effectif moyen
+Sciences mathematiques B,Medecine_Pharmacie,588,532,15.87,90.48,56,Effectif eleve
+Sciences mathematiques B,Medecine_Dentaire,228,202,15.48,88.6,26,Effectif moyen
+Sciences mathematiques B,ISPITS_Sante,105,92,12.78,87.62,13,Effectif moyen
+Sciences mathematiques B,ENCG,648,561,14.06,86.57,87,Effectif eleve
+Sciences mathematiques B,Ecole_Ingenieurs,3421,2884,14.37,84.3,537,Effectif eleve
+Sciences mathematiques B,CPGE,3892,3103,14.52,79.73,789,Effectif eleve
+Sciences mathematiques B,BTS_Formation_Prof,1074,835,12.09,77.75,239,Effectif eleve
+Sciences mathematiques B,Ecole_Privee,8124,6241,12.25,76.82,1883,Effectif eleve
+Sciences mathematiques B,EST_DUT,6454,4826,12.26,74.78,1628,Effectif eleve
+Sciences mathematiques B,Etranger,1032,759,13.31,73.55,273,Effectif eleve
+Sciences mathematiques B,FST,1383,886,13.17,64.06,497,Effectif eleve
+Sciences mathematiques B,Fac_Lettres,131,72,12.32,54.96,59,Effectif moyen
+Sciences mathematiques B,Fac_Eco_Gestion,638,275,12.03,43.1,363,Effectif eleve
+Sciences mathematiques B,Fac_Sciences,15222,6428,12.02,42.23,8794,Effectif eleve
+Sciences mathematiques B,Fac_Droit,375,155,12.04,41.33,220,Effectif moyen
+Sciences physiques,ENS_CRMEF,1557,1388,12.53,89.15,169,Effectif eleve
+Sciences physiques,Medecine_Dentaire,1366,1205,15.15,88.21,161,Effectif eleve
+Sciences physiques,ENCG,3935,3459,13.84,87.9,476,Effectif eleve
+Sciences physiques,Medecine_Pharmacie,3110,2689,15.59,86.46,421,Effectif eleve
+Sciences physiques,ISPITS_Sante,2937,2511,12.63,85.5,426,Effectif eleve
+Sciences physiques,Ecole_Ingenieurs,13451,11164,14.12,83.0,2287,Effectif eleve
+Sciences physiques,Agro_Veterinaire,820,680,14.55,82.93,140,Effectif eleve
+Sciences physiques,CPGE,11280,8875,14.34,78.68,2405,Effectif eleve
+Sciences physiques,BTS_Formation_Prof,13289,10339,12.0,77.8,2950,Effectif eleve
+Sciences physiques,Ecole_Privee,32403,25109,12.15,77.49,7294,Effectif eleve
+Sciences physiques,EST_DUT,41053,30607,12.21,74.55,10446,Effectif eleve
+Sciences physiques,Etranger,2962,2139,13.21,72.21,823,Effectif eleve
+Sciences physiques,FST,9163,5767,13.1,62.94,3396,Effectif eleve
+Sciences physiques,Fac_Lettres,1052,539,11.83,51.24,513,Effectif eleve
+Sciences physiques,Fac_Eco_Gestion,5093,2155,11.91,42.31,2938,Effectif eleve
+Sciences physiques,Fac_Sciences,82719,34818,11.9,42.09,47901,Effectif eleve
+Sciences physiques,Fac_Droit,5168,2107,11.89,40.77,3061,Effectif eleve

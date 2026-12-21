@@ -1,0 +1,66 @@
+﻿serie_bac,filiere_inscrit,nombre_etudiants,pourcentage_dans_serie
+Arts appliques,Fac_Lettres,2979,53.96
+Arts appliques,Fac_Droit,1124,20.36
+Arts appliques,Fac_Eco_Gestion,466,8.44
+Arts appliques,Ecole_Privee,279,5.05
+Arts appliques,ENS_CRMEF,261,4.73
+Lettres,Fac_Lettres,49118,55.77
+Lettres,Fac_Droit,17178,19.5
+Lettres,Fac_Eco_Gestion,7740,8.79
+Lettres,BTS_Formation_Prof,4086,4.64
+Lettres,Ecole_Privee,3838,4.36
+Sciences agronomiques,Fac_Sciences,4213,37.73
+Sciences agronomiques,BTS_Formation_Prof,1985,17.78
+Sciences agronomiques,EST_DUT,1309,11.72
+Sciences agronomiques,Ecole_Privee,1162,10.41
+Sciences agronomiques,Fac_Eco_Gestion,602,5.39
+Sciences de gestion comptable,Fac_Eco_Gestion,27796,47.99
+Sciences de gestion comptable,Fac_Droit,7988,13.79
+Sciences de gestion comptable,BTS_Formation_Prof,7007,12.1
+Sciences de gestion comptable,Ecole_Privee,5546,9.58
+Sciences de gestion comptable,EST_DUT,3906,6.74
+Sciences de la charia,Fac_Lettres,10430,55.95
+Sciences de la charia,Fac_Droit,3656,19.61
+Sciences de la charia,Fac_Eco_Gestion,1682,9.02
+Sciences de la charia,BTS_Formation_Prof,901,4.83
+Sciences de la charia,Ecole_Privee,777,4.17
+Sciences de la vie et de la terre,Fac_Sciences,128120,43.77
+Sciences de la vie et de la terre,Ecole_Privee,38808,13.26
+Sciences de la vie et de la terre,EST_DUT,24284,8.3
+Sciences de la vie et de la terre,BTS_Formation_Prof,21466,7.33
+Sciences de la vie et de la terre,ISPITS_Sante,14236,4.86
+Sciences economiques,Fac_Eco_Gestion,31519,46.25
+Sciences economiques,Fac_Droit,12671,18.59
+Sciences economiques,Ecole_Privee,6377,9.36
+Sciences economiques,BTS_Formation_Prof,5403,7.93
+Sciences economiques,ENCG,5262,7.72
+Sciences et technologies electriques,BTS_Formation_Prof,4163,35.08
+Sciences et technologies electriques,EST_DUT,3859,32.52
+Sciences et technologies electriques,Ecole_Privee,1223,10.31
+Sciences et technologies electriques,Fac_Sciences,935,7.88
+Sciences et technologies electriques,Fac_Eco_Gestion,655,5.52
+Sciences et technologies mecaniques,BTS_Formation_Prof,2872,35.6
+Sciences et technologies mecaniques,EST_DUT,2645,32.78
+Sciences et technologies mecaniques,Ecole_Privee,819,10.15
+Sciences et technologies mecaniques,Fac_Sciences,595,7.37
+Sciences et technologies mecaniques,Fac_Eco_Gestion,477,5.91
+Sciences humaines,Fac_Lettres,35204,55.95
+Sciences humaines,Fac_Droit,12363,19.65
+Sciences humaines,Fac_Eco_Gestion,5533,8.79
+Sciences humaines,BTS_Formation_Prof,2941,4.67
+Sciences humaines,Ecole_Privee,2767,4.4
+Sciences mathematiques A,Fac_Sciences,32634,32.61
+Sciences mathematiques A,Ecole_Privee,18273,18.26
+Sciences mathematiques A,EST_DUT,14240,14.23
+Sciences mathematiques A,CPGE,10275,10.27
+Sciences mathematiques A,Ecole_Ingenieurs,9068,9.06
+Sciences mathematiques B,Fac_Sciences,15222,34.98
+Sciences mathematiques B,Ecole_Privee,8124,18.67
+Sciences mathematiques B,EST_DUT,6454,14.83
+Sciences mathematiques B,CPGE,3892,8.94
+Sciences mathematiques B,Ecole_Ingenieurs,3421,7.86
+Sciences physiques,Fac_Sciences,82719,35.75
+Sciences physiques,EST_DUT,41053,17.74
+Sciences physiques,Ecole_Privee,32403,14.01
+Sciences physiques,Ecole_Ingenieurs,13451,5.81
+Sciences physiques,BTS_Formation_Prof,13289,5.74

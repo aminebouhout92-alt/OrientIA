@@ -1,0 +1,83 @@
+colonne,valeur,effectif
+sexe,F,574528
+sexe,M,425472
+region,Casablanca-Settat,222194
+region,Rabat-Sale-Kenitra,134694
+region,Marrakech-Safi,120494
+region,Fes-Meknes,118253
+region,Tanger-Tetouan-Al Hoceima,105100
+region,Souss-Massa,84751
+region,Oriental,68029
+region,Beni Mellal-Khenifra,67236
+region,Draa-Tafilalet,38847
+region,Guelmim-Oued Noun,19206
+region,Laayoune-Sakia El Hamra,15898
+region,Dakhla-Oued Ed-Dahab,5298
+milieu,urbain,778280
+milieu,rural,221720
+type_lycee,public,877684
+type_lycee,prive,122316
+niveau_etudes_pere,primaire,310405
+niveau_etudes_pere,secondaire,271733
+niveau_etudes_pere,aucun,271611
+niveau_etudes_pere,superieur,116378
+niveau_etudes_pere,nan,29873
+niveau_etudes_mere,primaire,310503
+niveau_etudes_mere,secondaire,271655
+niveau_etudes_mere,aucun,271449
+niveau_etudes_mere,superieur,116429
+niveau_etudes_mere,nan,29964
+serie_bac,Sciences de la vie et de la terre,292719
+serie_bac,Sciences physiques,231358
+serie_bac,Sciences mathematiques A,100075
+serie_bac,Lettres,88079
+serie_bac,Sciences economiques,68151
+serie_bac,Sciences humaines,62915
+serie_bac,Sciences de gestion comptable,57917
+serie_bac,Sciences mathematiques B,43522
+serie_bac,Sciences de la charia,18642
+serie_bac,Sciences et technologies electriques,11868
+serie_bac,Sciences agronomiques,11165
+serie_bac,Sciences et technologies mecaniques,8068
+serie_bac,Arts appliques,5521
+mention,Passable,514252
+mention,Assez bien,342281
+mention,Bien,119024
+mention,Tres bien,24443
+filiere_voeu1,Fac_Sciences,110210
+filiere_voeu1,Fac_Lettres,86986
+filiere_voeu1,Ecole_Ingenieurs,83800
+filiere_voeu1,CPGE,78540
+filiere_voeu1,Medecine_Pharmacie,77312
+filiere_voeu1,Fac_Eco_Gestion,66853
+filiere_voeu1,Ecole_Privee,68233
+filiere_voeu1,EST_DUT,60220
+filiere_voeu1,FST,55303
+filiere_voeu1,Fac_Droit,53504
+filiere_voeu1,BTS_Formation_Prof,49573
+filiere_voeu1,ENCG,47070
+filiere_voeu1,ENS_CRMEF,39861
+filiere_voeu1,Etranger,38803
+filiere_voeu1,ISPITS_Sante,37662
+filiere_voeu1,Medecine_Dentaire,25064
+filiere_voeu1,Agro_Veterinaire,21006
+filiere_inscrit,Fac_Sciences,265776
+filiere_inscrit,Ecole_Privee,120396
+filiere_inscrit,Fac_Lettres,103124
+filiere_inscrit,EST_DUT,103302
+filiere_inscrit,Fac_Eco_Gestion,96341
+filiere_inscrit,Fac_Droit,74972
+filiere_inscrit,BTS_Formation_Prof,67812
+filiere_inscrit,CPGE,29410
+filiere_inscrit,Ecole_Ingenieurs,29529
+filiere_inscrit,FST,25389
+filiere_inscrit,ISPITS_Sante,18607
+filiere_inscrit,ENCG,17737
+filiere_inscrit,ENS_CRMEF,15589
+filiere_inscrit,Etranger,11776
+filiere_inscrit,Medecine_Pharmacie,11685
+filiere_inscrit,Medecine_Dentaire,4754
+filiere_inscrit,Agro_Veterinaire,3801
+statut_annee1,valide,598712
+statut_annee1,redouble,227529
+statut_annee1,abandon,173759
