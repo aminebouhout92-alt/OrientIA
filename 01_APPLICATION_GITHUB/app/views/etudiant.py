@@ -39,7 +39,7 @@ def afficher():
             for i, matiere in enumerate(matieres):
                 notes[matiere] = cols[i % 2].number_input(
                     f"{libelle(matiere)} (/20)", min_value=0.0, max_value=20.0,
-                    value=None, placeholder="Non suivie", step=0.25, key=f"orientia_note_{matiere}")
+                    value=12.0, step=0.25, key=f"orientia_note_{matiere}")
             st.markdown("#### 02 · Préférences")
             regions = sorted(df["region"].dropna().unique().tolist())
             region = st.selectbox("Région de référence", regions)
@@ -54,7 +54,7 @@ def afficher():
             st.info("Le score de compatibilité est une indication calculée à partir des profils moyens disponibles. Il ne représente pas une probabilité d'admission.")
             return
         try:
-            resultat = recommander(profils, {k: v for k, v in notes.items() if v is not None}, interets)
+            resultat = recommander(profils, notes, interets)
         except ValueError as exc:
             st.error(f"Impossible de calculer les recommandations : {exc}")
             return

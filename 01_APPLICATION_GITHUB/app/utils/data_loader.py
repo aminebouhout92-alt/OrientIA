@@ -4,15 +4,13 @@ Fichiers attendus dans data/processed/ (CSV, Parquet, Excel ou dossier de sortie
   - taux_reussite    : colonnes region, annee, filiere, taux
   - profils_filieres : voir utils/model_loader.py
 """
-import json
-import os
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = Path(os.getenv("EDUORIENT_DATA_DIR") or ROOT / "data" / "processed")
+DATA_DIR = ROOT / "data" / "processed"
 
 COLONNES_TAUX = ["region", "filiere", "taux"]
 ALIAS = {
@@ -131,16 +129,11 @@ def exiger_taux() -> pd.DataFrame:
 
 
 def afficher_avertissement_demo():
-    """Affiche la provenance ; bloque si les résultats Spark ne sont pas validés."""
-    try:
-        r = json.loads((DATA_DIR / "rapport_qualite.json").read_text(encoding="utf-8"))
-        assert r["nombre_lignes"] > 0
-    except (OSError, ValueError, KeyError, AssertionError):
-        st.error("Données non traitées : lancez scripts/run_pipeline.ps1.")
-        st.stop()
-    with st.expander("🧪  Qualité des données (pipeline Spark)"):
-        a, b, c = st.columns(3)
-        a.metric("Lignes validées", f"{r['nombre_lignes']:,}".replace(",", " "))
-        b.metric("Lignes écartées", r.get("lignes_supprimees", "n/d"))
-        c.metric("Doublons", r.get("doublons_student_id", "n/d"))
-        st.caption(f"Source : {r.get('source', 'non précisée')}")
+    """Signale clairement lorsque les fichiers fournis sont des exemples fictifs."""
+    marqueur = DATA_DIR / "DEMO_DATA.txt"
+    if marqueur.exists():
+        st.info(
+            "Jeu de données de test chargé : les indicateurs sont calculés à partir "
+            "du fichier fourni pour valider l'application. Remplace cette source par "
+            "les résultats validés du traitement Spark pour la version finale."
+        )

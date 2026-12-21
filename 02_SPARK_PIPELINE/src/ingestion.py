@@ -1,258 +1,110 @@
-
-"""Ingestion et nettoyage du dataset EduOrient AI."""
-
+"""Tâches 10 et 11 : ingestion, nettoyage et contrôles qualité (PySpark)."""
 import json
-from pathlib import Path
 
-from pyspark.sql import functions as F
-from pyspark.sql.types import StringType
+from pyspark.sql import DataFrame, SparkSession, functions as F
+from pyspark.sql.types import (DoubleType, IntegerType, StringType,
+                               StructField, StructType)
 
 import config as cfg
 
+# Schéma explicite : plus rapide qu'inferSchema et détecte les colonnes manquantes.
+SCHEMA = StructType([
+    StructField("student_id", IntegerType()),
+    StructField("region", StringType()),
+    StructField("age", IntegerType()),
+    StructField("bac_type", StringType()),
+    StructField("bac_average", DoubleType()),
+    StructField("math_score", DoubleType()),
+    StructField("physics_score", DoubleType()),
+    StructField("svt_score", DoubleType()),
+    StructField("french_score", DoubleType()),
+    StructField("english_score", DoubleType()),
+    StructField("economics_score", DoubleType()),
+    StructField("study_hours_week", IntegerType()),
+    StructField("attendance_rate", IntegerType()),
+    StructField("chosen_field", StringType()),
+    StructField("institution_type", StringType()),
+    StructField("success", IntegerType()),
+    StructField("employment_rate_field", DoubleType()),
+    StructField("satisfaction_score", IntegerType()),
+    StructField("choice_reason", StringType()),
+])
 
-# Colonnes textuelles à nettoyer
-TEXT_COLS = [
-    "sexe",
-    "region",
-    "milieu",
-    "type_lycee",
-    "cours_soutien",
-    "niveau_etudes_pere",
-    "niveau_etudes_mere",
-    "quartile_revenu",
-    "serie_bac",
-    "mention",
-    "filiere_voeu1",
-    "admis_voeu1",
-    "filiere_inscrit",
-    "boursier",
-    "statut_annee1",
-]
+TEXT_COLS = ["region", "bac_type", "chosen_field", "institution_type", "choice_reason"]
+KEY_COLS = ["student_id", "region", "chosen_field", "success"]
 
-# Colonnes numériques
-NUMERIC_COLS = [
-    "age_bac",
-    "revenu_menage_mensuel_mad",
-    "note_math",
-    "note_physique_chimie",
-    "note_svt",
-    "note_sci_ing",
-    "note_eco_gestion",
-    "note_arabe",
-    "note_francais",
-    "note_anglais",
-    "note_philo",
-    "note_hist_geo",
-    "moyenne_cc",
-    "moyenne_regional",
-    "moyenne_national",
-    "moyenne_generale",
-    "distance_etablissement_km",
-    "success",
-]
-
-KEY_COLS = [
-    "student_id",
-    "region",
-    "filiere_inscrit",
-    "success",
-]
-
-GRADE_COLS = [
-    "note_math",
-    "note_physique_chimie",
-    "note_svt",
-    "note_sci_ing",
-    "note_eco_gestion",
-    "note_arabe",
-    "note_francais",
-    "note_anglais",
-    "note_philo",
-    "note_hist_geo",
-]
-
-AVERAGE_COLS = [
-    "moyenne_cc",
-    "moyenne_regional",
-    "moyenne_national",
-    "moyenne_generale",
-]
-
+# colonne -> (min, max) autorisés
 RANGES = {
-    "age_bac": (15, 30),
-    "revenu_menage_mensuel_mad": (0, None),
-    "distance_etablissement_km": (0, None),
+    **{c: (0, 20) for c in cfg.GRADE_COLS},
+    "bac_average": (0, 20),
+    "age": (15, 30),
+    "attendance_rate": (0, 100),
+    "study_hours_week": (0, 80),
     "success": (0, 1),
+    "satisfaction_score": (1, 5),
+    "employment_rate_field": (0, 100),
 }
 
-for column in GRADE_COLS + AVERAGE_COLS:
-    RANGES[column] = (0, 20)
+
+def get_spark() -> SparkSession:
+    return (SparkSession.builder.appName("OrientIA")
+            .master(cfg.SPARK_MASTER)
+            .config("spark.sql.shuffle.partitions", "8")
+            .config("spark.hadoop.dfs.replication", "1")  # 1 seul datanode
+            .getOrCreate())
 
 
-def read_raw(spark):
-    """Lire le nouveau dataset CSV."""
-
-    print("Lecture du dataset students.csv...")
-
-    df = (
-        spark.read
-        .option("header", True)
-        .option("inferSchema", True)
-        .option("encoding", "UTF-8")
-        .option("mode", "PERMISSIVE")
-        .csv(cfg.RAW_PATH)
-    )
-
-    if not df.columns:
-        raise ValueError("Le dataset est vide ou illisible.")
-
-    missing = [
-        col for col in cfg.REQUIRED_COLS
-        if col not in df.columns
-    ]
-
-    if missing:
-        raise ValueError(
-            f"Colonnes obligatoires manquantes : {missing}"
-        )
-
-    print(f"Colonnes détectées : {len(df.columns)}")
-
-    return df
+def read_raw(spark: SparkSession) -> DataFrame:
+    return (spark.read.option("header", True).option("encoding", "UTF-8")
+            .schema(SCHEMA).csv(cfg.RAW_PATH))
 
 
-def clean(df):
-    """Nettoyer les données et convertir les types."""
-
-    print("Nettoyage du dataset...")
-
-    # Nettoyage des espaces dans les colonnes texte
-    for column in TEXT_COLS:
-        if column in df.columns:
-            if isinstance(
-                df.schema[column].dataType,
-                StringType
-            ):
-                df = df.withColumn(
-                    column,
-                    F.trim(F.col(column))
-                )
-
-                df = df.withColumn(
-                    column,
-                    F.when(
-                        F.col(column) == "",
-                        None
-                    ).otherwise(F.col(column))
-                )
-
-    # Conversion des colonnes numériques
-    for column in NUMERIC_COLS:
-        if column in df.columns:
-            df = df.withColumn(
-                column,
-                F.col(column).cast("double")
-            )
-
-    # Suppression des doublons
-    df = df.dropDuplicates(["student_id"])
-
-    # Suppression des lignes sans informations essentielles
-    df = df.dropna(subset=KEY_COLS)
-
-    # Filtrage des valeurs numériques hors limites
-    for column, limits in RANGES.items():
-        if column not in df.columns:
-            continue
-
-        minimum, maximum = limits
-
-        # Une valeur absente (matière hors série) n'est pas une anomalie.
-        valid = F.col(column) >= minimum
-        if maximum is not None:
-            valid = valid & (F.col(column) <= maximum)
-        df = df.filter(F.col(column).isNull() | valid)
-
-    return df
+def _bad_range(col: str):
+    lo, hi = RANGES[col]
+    return F.col(col).isNotNull() & ((F.col(col) < lo) | (F.col(col) > hi))
 
 
-def quality_report(df, initial, doublons):
-    """Générer un rapport de qualité des données."""
-
-    print("Génération du rapport de qualité...")
-
-    total = df.count()
-
-    if total == 0:
-        raise ValueError("Aucune ligne valide après nettoyage.")
-    null_counts = df.select(
-        [F.count(F.when(F.col(c).isNull(), 1)).alias(c) for c in df.columns]
-    ).first().asDict()
-
-    report = {
-        "nombre_lignes": total,
-        "nombre_colonnes": len(df.columns),
-        "colonnes": df.columns,
-        "valeurs_nulles": null_counts,
-        "lignes_initiales": initial,
-        "lignes_supprimees": initial - total,
-        "doublons_student_id": doublons,
-        "source": cfg.RAW_FILE,
+def quality_report(df: DataFrame) -> dict:
+    """Mesure les problèmes sur les données brutes (avant nettoyage)."""
+    n = df.count()
+    exprs = [F.count(F.when(F.col(c).isNull(), 1)).alias(f"null_{c}") for c in df.columns]
+    exprs += [F.count(F.when(_bad_range(c), 1)).alias(f"range_{c}") for c in RANGES]
+    exprs += [F.count(F.when(F.col(c) != F.trim(F.col(c)), 1)).alias(f"space_{c}") for c in TEXT_COLS]
+    row = df.agg(*exprs).first().asDict()
+    return {
+        "lignes_brutes": n,
+        "doublons_exacts": n - df.dropDuplicates().count(),
+        "doublons_student_id": n - df.select("student_id").distinct().count(),
+        "valeurs_nulles": {c: row[f"null_{c}"] for c in df.columns if row[f"null_{c}"]},
+        "valeurs_hors_bornes": {c: row[f"range_{c}"] for c in RANGES if row[f"range_{c}"]},
+        "espaces_parasites": {c: row[f"space_{c}"] for c in TEXT_COLS if row[f"space_{c}"]},
+        "modalites": {c: df.select(c).distinct().count() for c in TEXT_COLS},
     }
 
-    report_path = Path(cfg.QUALITY_REPORT)
-    report_path.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
 
-    with open(
-        report_path,
-        "w",
-        encoding="utf-8"
-    ) as file:
-        json.dump(
-            report,
-            file,
-            ensure_ascii=False,
-            indent=4
-        )
-
-    print(f"Rapport enregistré : {report_path}")
-
-    return report
+def clean(df: DataFrame) -> DataFrame:
+    """Trim, doublons, clés nulles, valeurs hors bornes."""
+    for c in TEXT_COLS:
+        df = df.withColumn(c, F.trim(F.col(c)))
+    df = df.dropDuplicates(["student_id"]).dropna(subset=KEY_COLS)
+    for c in RANGES:
+        df = df.filter(F.col(c).isNull() | ~_bad_range(c))
+    return df
 
 
-def run(spark):
-    """Exécuter toute l'étape d'ingestion."""
+def run(spark: SparkSession) -> DataFrame:
+    raw = read_raw(spark).cache()
+    report = quality_report(raw)
+    df = clean(raw)
+    report["lignes_propres"] = df.count()
+    report["lignes_supprimees"] = report["lignes_brutes"] - report["lignes_propres"]
+    cfg.QUALITY_REPORT.parent.mkdir(parents=True, exist_ok=True)
+    cfg.QUALITY_REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+    df.write.mode("overwrite").parquet(cfg.CLEAN_PATH)
+    return df
 
-    print("\n========== INGESTION EDUORIENT AI ==========")
 
-    raw_df = read_raw(spark)
-
-    initial_count = raw_df.count()
-
-    print(f"Lignes initiales : {initial_count}")
-
-    doublons = initial_count - raw_df.select("student_id").distinct().count()
-    clean_df = clean(raw_df).cache()
-
-    final_count = clean_df.count()
-
-    print(f"Lignes après nettoyage : {final_count}")
-    print(f"Lignes supprimées : {initial_count - final_count}")
-
-    quality_report(clean_df, initial_count, doublons)
-
-    # Sauvegarde dans un nouveau dossier Parquet
-    print("Sauvegarde du dataset nettoyé...")
-
-    (
-        clean_df.write
-        .mode("overwrite")
-        .parquet(cfg.CLEAN_PATH)
-    )
-
-    print("Ingestion terminée avec succès.")
-
-    return clean_df
+if __name__ == "__main__":
+    s = get_spark()
+    run(s)
+    s.stop()

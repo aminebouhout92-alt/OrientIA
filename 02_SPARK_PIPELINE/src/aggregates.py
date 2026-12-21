@@ -1,99 +1,43 @@
+"""Tâche 12 : agrégats consommés par l'application Streamlit.
 
-"""Agrégations Spark pour EduOrient AI."""
+Schémas imposés par l'application (voir README) :
+  taux_reussite.csv    : region, filiere, taux (en %), effectif
+  profils_filieres.csv : filiere + moyenne des notes par matière (étudiants ayant réussi)
+"""
+import csv
 
-from pyspark.sql import functions as F
+from pyspark.sql import DataFrame, functions as F
 
 import config as cfg
 
 
-def calculate_success_rates(df):
-    """Calculer le taux de réussite par région et filière."""
-
-    print("Calcul des taux de réussite...")
-
-    result = (
-        df.groupBy(
-            "region",
-            "filiere_inscrit"
-        )
-        .agg(
-            (
-                F.avg(F.col("success")) * 100
-            ).alias("taux"),
-            F.count("*").alias("effectif")
-        )
-        .withColumnRenamed(
-            "filiere_inscrit",
-            "filiere"
-        )
-        .withColumn(
-            "taux",
-            F.round(F.col("taux"), 2)
-        )
-        .orderBy(
-            "region",
-            "filiere"
-        )
-    )
-
-    return result
+def taux_reussite(df: DataFrame) -> DataFrame:
+    return (df.groupBy("region", F.col("chosen_field").alias("filiere"))
+            .agg(F.round(F.avg("success") * 100, 1).alias("taux"),
+                 F.count("*").alias("effectif"))
+            .orderBy("region", "filiere"))
 
 
-def calculate_field_profiles(df):
-    """Calculer le profil scolaire moyen de chaque filière."""
-
-    print("Calcul des profils des filières...")
-
-    aggregations = [
-        F.round(
-            F.avg(F.col(column)),
-            2
-        ).alias(column)
-        for column in cfg.GRADE_COLS
-    ]
-
-    result = (
-        df.filter(F.col("success") == 1)
-        .groupBy("filiere_inscrit")
-        .agg(*aggregations)
-        .withColumnRenamed(
-            "filiere_inscrit",
-            "filiere"
-        )
-        .orderBy("filiere")
-    )
-
-    return result
+def profils_filieres(df: DataFrame) -> DataFrame:
+    return (df.filter(F.col("success") == 1)
+            .groupBy(F.col("chosen_field").alias("filiere"))
+            .agg(*[F.avg(c).alias(c) for c in cfg.GRADE_COLS])
+            .orderBy("filiere"))
 
 
-def export_csv(df, filename):
-    """Exporter un petit agrégat en CSV (écrit par le driver, local ou HDFS)."""
-    cfg.APP_DIR.mkdir(parents=True, exist_ok=True)
-    path = cfg.APP_DIR / filename
-    df.toPandas().to_csv(path, index=False, encoding="utf-8-sig")
-    df.write.mode("overwrite").parquet(f"{cfg.AGG_DIR}/{path.stem}")
-    print(f"Fichier exporté : {path}")
+def run(df: DataFrame) -> None:
+    taux, profils = taux_reussite(df), profils_filieres(df)
+    # 1) Stockage distribué (HDFS ou dossier local) en Parquet
+    taux.write.mode("overwrite").parquet(f"{cfg.AGG_DIR}/taux_reussite")
+    profils.write.mode("overwrite").parquet(f"{cfg.AGG_DIR}/profils_filieres")
+    # 2) Export CSV unique pour l'application (tables minuscules : 144 et 12 lignes).
+    #    Sans pandas : collect() + module csv (utf-8-sig comme les tables d'origine).
+    _export_csv(taux, cfg.APP_DIR / "taux_reussite.csv")
+    _export_csv(profils, cfg.APP_DIR / "profils_filieres.csv")
 
 
-def run(df):
-    """Exécuter toutes les agrégations."""
-
-    print("\n========== AGGREGATIONS EDUORIENT AI ==========")
-
-    success_rates = calculate_success_rates(df)
-
-    profiles = calculate_field_profiles(df)
-
-    export_csv(
-        success_rates,
-        "taux_reussite.csv"
-    )
-
-    export_csv(
-        profiles,
-        "profils_filieres.csv"
-    )
-
-    print("Agrégations terminées avec succès.")
-
-    return success_rates, profiles
+def _export_csv(df: DataFrame, path) -> None:
+    with open(path, "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(df.columns)
+        w.writerows(tuple(r) for r in df.collect())

@@ -1,5 +1,3 @@
-> Lancement et état actuel : voir `../README.md` (prioritaire sur ce document).
-
 # OrientIA — Plateforme d'aide à l'orientation
 
 OrientIA est une application web développée avec **Python, Streamlit, Pandas et Plotly** dans le cadre d'un projet Big Data. Elle propose deux espaces :

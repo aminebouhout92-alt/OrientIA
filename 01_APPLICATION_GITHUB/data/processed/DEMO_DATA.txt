@@ -1,0 +1,4 @@
+Jeu de données de test fourni pour valider l'application OrientIA.
+Les tableaux de bord sont calculés à partir de 100 000 observations du fichier source.
+Les résultats sont destinés aux tests et ne doivent pas être présentés comme des statistiques officielles.
+La source ne contient pas de colonne année ; aucune année n'est inventée.
